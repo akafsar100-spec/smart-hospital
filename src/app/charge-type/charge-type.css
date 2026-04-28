@@ -1,0 +1,190 @@
+/* Match Charges layout exactly */
+.settings-container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    position: relative;
+    align-items: flex-start;
+}
+
+.settings-content {
+    flex: 1;
+}
+
+/* Card */
+.setting-card {
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.setting-card-header {
+    padding: 15px 20px;
+    border-bottom: 1px solid #f4f4f4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.setting-card-header h5 {
+    margin: 0;
+    font-size: 16px;
+    color: #333;
+    font-weight: 400;
+}
+
+.setting-card-body {
+    padding: 20px;
+}
+
+/* Buttons */
+.btn {
+    padding: 6px 12px;
+    border-radius: 3px;
+    font-size: 13px;
+    font-weight: 400;
+    cursor: pointer;
+    border: 1px solid transparent;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    transition: all 0.2s ease;
+}
+
+.btn-primary.add-btn {
+    background: #3598dc;
+    border-color: #3598dc;
+    color: #fff;
+}
+
+.btn-primary.add-btn:hover {
+    background: #2a80b9;
+}
+
+/* Table Controls */
+.table-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.search-input {
+    width: 250px;
+    padding: 8px 12px;
+    border: 1px solid #dcdfe3;
+    border-radius: 4px;
+    font-size: 13px;
+    color: #333;
+}
+
+.search-input:focus {
+    border-color: #3598dc;
+    outline: none;
+}
+
+.actions-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.export-options {
+    display: flex;
+    gap: 12px;
+    color: #666;
+}
+
+.export-options i {
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.export-options i:hover {
+    color: #3598dc;
+}
+
+/* Data Table */
+.table-responsive {
+    overflow-x: auto;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.data-table th {
+    text-align: left;
+    padding: 12px 15px;
+    background: #f8fbff;
+    color: #555;
+    font-weight: 500;
+    font-size: 13px;
+    border-bottom: 1px solid #edf1f4;
+    white-space: nowrap;
+}
+
+.data-table th i {
+    font-size: 11px;
+    margin-left: 5px;
+    color: #bbb;
+}
+
+.data-table td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #f1f4f6;
+    color: #666;
+    font-size: 13px;
+}
+
+.data-table tr:hover td {
+    background: #f9fcff;
+}
+
+.text-right {
+    text-align: right;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+}
+
+.actions i {
+    cursor: pointer;
+    font-size: 12px;
+    color: #666;
+}
+
+.actions i:hover {
+    color: #3598dc;
+}
+
+/* Footer & Pagination */
+.table-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    color: #777;
+    font-size: 13px;
+}
+
+.pagination {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.active-page {
+    background: #3598dc;
+    color: #fff;
+    width: 24px;
+    height: 24px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}

@@ -1,0 +1,187 @@
+:host {
+  display: block;
+  font-family: 'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  color: #333;
+}
+
+.content {
+  padding: 15px;
+}
+
+.content-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.content-header h2 {
+  font-size: 24px;
+  font-weight: 400;
+  color: #333;
+}
+
+.header-actions {
+  display: flex;
+  gap: 5px;
+}
+
+.btn {
+  padding: 6px 12px;
+  border-radius: 3px;
+  border: none;
+  font-size: 12px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #fff;
+}
+
+.btn-primary {
+  background: #3c8dbc;
+}
+
+.btn-primary:hover {
+  background: #367fa9;
+}
+
+.btn-secondary {
+  background: #3c8dbc;
+}
+
+.btn-secondary:hover {
+  background: #367fa9;
+}
+
+.data-card {
+  background: #fff;
+  border-top: 3px solid #d2d6de;
+  border-radius: 3px;
+  padding: 15px;
+  box-shadow: 0 1px 1px rgba(0,0,0,0.1);
+}
+
+.table-controls {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.search-table input {
+  border: 1px solid #d2d6de;
+  padding: 5px 10px;
+  width: 200px;
+}
+
+.table-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.rows-select {
+  border: 1px solid #d2d6de;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.export-btns {
+  display: flex;
+  gap: 10px;
+  color: #333;
+}
+
+.export-btns i {
+  cursor: pointer;
+}
+
+.export-btns i:hover {
+  color: #3c8dbc;
+}
+
+.table-responsive {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  text-align: left;
+  padding: 10px;
+  border-bottom: 2px solid #f4f4f4;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+th input[type="checkbox"] {
+  cursor: pointer;
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid #f4f4f4;
+}
+
+.patient-name {
+  color: #3c8dbc;
+  cursor: pointer;
+}
+
+.patient-name:hover {
+  text-decoration: underline;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+.actions i {
+  cursor: pointer;
+  color: #666;
+}
+
+.actions i:hover {
+  color: #3c8dbc;
+}
+
+.table-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 15px;
+  color: #777;
+  font-size: 12px;
+}
+
+.pagination {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.pagination i {
+  cursor: pointer;
+  color: #777;
+}
+
+.pagination i:hover {
+  color: #3c8dbc;
+}
+
+.active-page {
+  background: #3c8dbc;
+  color: #fff;
+  padding: 2px 8px;
+  border-radius: 3px;
+}

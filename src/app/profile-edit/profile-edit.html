@@ -1,0 +1,187 @@
+<div class="profile-edit-container">
+    <div class="form-card">
+        <div class="form-header">
+            <h3>Basic Information</h3>
+        </div>
+        <div class="form-body">
+            <div class="form-row">
+                <div class="form-group col-3">
+                    <label>Staff ID <span class="required">*</span></label>
+                    <input type="text" [(ngModel)]="staffData.staffId" class="form-control" readonly>
+                </div>
+                <div class="form-group col-3">
+                    <label>Role <span class="required">*</span></label>
+                    <select [(ngModel)]="staffData.role" class="form-control">
+                        <option value="Super Admin">Super Admin</option>
+                        <option value="Admin">Admin</option>
+                        <option value="Doctor">Doctor</option>
+                    </select>
+                </div>
+                <div class="form-group col-3">
+                    <label>Designation</label>
+                    <select [(ngModel)]="staffData.designation" class="form-control">
+                        <option value="">Select</option>
+                        <option value="Senior">Senior</option>
+                    </select>
+                </div>
+                <div class="form-group col-3">
+                    <label>Department</label>
+                    <select [(ngModel)]="staffData.department" class="form-control">
+                        <option value="">Select</option>
+                        <option value="IT">IT</option>
+                        <option value="Medical">Medical</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group col-3">
+                    <label>Specialist</label>
+                    <select [(ngModel)]="staffData.specialist" class="form-control">
+                        <option value="">Select Specialist</option>
+                    </select>
+                </div>
+                <div class="form-group col-3">
+                    <label>First Name <span class="required">*</span></label>
+                    <input type="text" [(ngModel)]="staffData.firstName" class="form-control">
+                </div>
+                <div class="form-group col-3">
+                    <label>Last Name</label>
+                    <input type="text" [(ngModel)]="staffData.lastName" class="form-control">
+                </div>
+                <div class="form-group col-3">
+                    <label>Father Name</label>
+                    <input type="text" [(ngModel)]="staffData.fatherName" class="form-control">
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group col-3">
+                    <label>Mother Name</label>
+                    <input type="text" [(ngModel)]="staffData.motherName" class="form-control">
+                </div>
+                <div class="form-group col-3">
+                    <label>Gender <span class="required">*</span></label>
+                    <select [(ngModel)]="staffData.gender" class="form-control">
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                    </select>
+                </div>
+                <div class="form-group col-3">
+                    <label>Marital Status</label>
+                    <select [(ngModel)]="staffData.maritalStatus" class="form-control">
+                        <option value="">Select</option>
+                        <option value="Single">Single</option>
+                        <option value="Married">Married</option>
+                    </select>
+                </div>
+                <div class="form-group col-3">
+                    <label>Blood Group</label>
+                    <select [(ngModel)]="staffData.bloodGroup" class="form-control">
+                        <option value="">Select</option>
+                        <option value="A+">A+</option>
+                        <option value="B+">B+</option>
+                        <option value="O+">O+</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group col-3">
+                    <label>Date Of Birth <span class="required">*</span></label>
+                    <input type="date" [(ngModel)]="staffData.dob" class="form-control">
+                </div>
+                <div class="form-group col-3">
+                    <label>Date Of Joining</label>
+                    <input type="date" [(ngModel)]="staffData.dateOfJoining" class="form-control">
+                </div>
+                <div class="form-group col-3">
+                    <label>Phone</label>
+                    <input type="text" [(ngModel)]="staffData.phone" class="form-control">
+                </div>
+                <div class="form-group col-3">
+                    <label>Emergency Contact</label>
+                    <input type="text" [(ngModel)]="staffData.emergencyContact" class="form-control">
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group col-6">
+                    <label>Email <span class="required">*</span></label>
+                    <input type="email" [(ngModel)]="staffData.email" class="form-control">
+                </div>
+                <div class="form-group col-6">
+                    <label>Photo</label>
+                    <div class="file-upload">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                        <span>Drop a file here or click</span>
+                        <input type="file" class="file-input">
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group col-6">
+                    <label>Current Address</label>
+                    <textarea [(ngModel)]="staffData.currentAddress" class="form-control" rows="2"></textarea>
+                </div>
+                <div class="form-group col-6">
+                    <label>Permanent Address</label>
+                    <textarea [(ngModel)]="staffData.permanentAddress" class="form-control" rows="2"></textarea>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group col-3">
+                    <label>Qualification</label>
+                    <input type="text" [(ngModel)]="staffData.qualification" class="form-control">
+                </div>
+                <div class="form-group col-3">
+                    <label>Work Experience</label>
+                    <input type="text" [(ngModel)]="staffData.workExperience" class="form-control">
+                </div>
+                <div class="form-group col-3">
+                    <label>Specialization</label>
+                    <input type="text" [(ngModel)]="staffData.specialization" class="form-control">
+                </div>
+                <div class="form-group col-3">
+                    <label>Note</label>
+                    <input type="text" class="form-control">
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group col-4">
+                    <label>Pan Number</label>
+                    <input type="text" [(ngModel)]="staffData.panNumber" class="form-control">
+                </div>
+                <div class="form-group col-4">
+                    <label>National Identification Number</label>
+                    <input type="text" [(ngModel)]="staffData.nationalId" class="form-control">
+                </div>
+                <div class="form-group col-4">
+                    <label>Local Identification Number</label>
+                    <input type="text" [(ngModel)]="staffData.localId" class="form-control">
+                </div>
+            </div>
+            
+            <div class="form-row">
+                <div class="form-group col-12">
+                    <label>Reference Contact</label>
+                    <input type="text" class="form-control">
+                </div>
+            </div>
+        </div>
+
+        <div class="form-section-expandable">
+            <span>Add More Details</span>
+            <i class="fas fa-plus"></i>
+        </div>
+
+        <div class="form-footer">
+            <button class="save-btn" (click)="saveProfile()">
+                <i class="fas fa-check-circle"></i> Save
+            </button>
+        </div>
+    </div>
+</div>

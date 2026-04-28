@@ -1,0 +1,88 @@
+
+<!-- Main Page Content -->
+    <main class="content">
+        <div class="appointment-card">
+            <div class="card-header">
+                <div class="tabs">
+                    <div class="tab active">Today Appointment</div>
+                    <div class="tab">Upcoming Appointment</div>
+                    <div class="tab">Old Appointment</div>
+                </div>
+                <button class="btn-add-appointment">
+                    <i class="fas fa-plus"></i> Add Appointment
+                </button>
+            </div>
+            <div class="card-body">
+                <div class="table-controls">
+                    <div class="table-search">
+                        <label>Search...</label>
+                        <input type="text">
+                    </div>
+                    <div class="table-actions">
+                        <div class="per-page">
+                            <select>
+                                <option>100</option>
+                            </select>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="export-icons">
+                            <i class="far fa-copy" title="Copy"></i>
+                            <i class="far fa-file-excel" title="Excel"></i>
+                            <i class="far fa-file-pdf" title="PDF"></i>
+                            <i class="far fa-file-alt" title="CSV"></i>
+                            <i class="fas fa-print" title="Print"></i>
+                            <i class="fas fa-columns" title="Column visibility"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="table-wrapper">
+                    <table class="appointment-table">
+                        <thead>
+                            <tr>
+                                <th>Patient Name <i class="fas fa-sort"></i></th>
+                                <th>Appointment No <i class="fas fa-sort"></i></th>
+                                <th>Appointment Date <i class="fas fa-sort"></i></th>
+                                <th>Phone <i class="fas fa-sort"></i></th>
+                                <th>Gender</th>
+                                <th>Doctor</th>
+                                <th>Source</th>
+                                <th>Created By <i class="fas fa-sort"></i></th>
+                                <th>Priority <i class="fas fa-sort"></i></th>
+                                <th>Live Consultant</th>
+                                <th>Alternate Address <i class="fas fa-sort"></i></th>
+                                <th>Fees ($) <i class="fas fa-sort"></i></th>
+                                <th>Discount (%) <i class="fas fa-sort"></i></th>
+                                <th>Paid ($) <i class="fas fa-sort"></i></th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td colspan="15" class="empty-cell">
+                                    <div class="no-data-msg">No data available in table</div>
+                                    <div class="empty-state-content">
+                                        <div class="illustration">
+                                            <img src="https://img.icons8.com/isometric/200/folder-invoices.png"
+                                                alt="Empty Folder">
+                                        </div>
+                                        <div class="action-prompt">
+                                            <i class="fas fa-long-arrow-alt-left"></i> Add new record or search
+                                            with different criteria.
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="table-footer">
+                    <div class="records-info">Records: 0 to 0 of 0</div>
+                    <div class="pagination">
+                        <i class="fas fa-chevron-left"></i>
+                        <i class="fas fa-chevron-right"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>

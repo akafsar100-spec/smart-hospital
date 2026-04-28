@@ -1,0 +1,77 @@
+<div class="settings-container">
+    <!-- Left Column: Settings Sidebar -->
+    <app-fo-sidebar></app-fo-sidebar>
+
+    <!-- Right Column: Settings Content -->
+    <div class="settings-content">
+        <div class="setting-card">
+            <div class="setting-card-header d-flex justify-content-between align-items-center">
+                <h5>Purpose List</h5>
+                <button class="btn btn-primary btn-sm btn-add"><i class="fas fa-plus"></i> Add Purpose</button>
+            </div>
+            
+            <div class="setting-card-body">
+                <div class="table-controls mb-3 d-flex justify-content-between align-items-center">
+                    <div class="search-container">
+                        <input type="text" class="form-control" placeholder="Search...">
+                    </div>
+                    <div class="action-icons">
+                        <i class="far fa-copy" title="Copy"></i>
+                        <i class="fas fa-file-excel" title="Excel"></i>
+                        <i class="fas fa-file-csv" title="CSV"></i>
+                        <i class="fas fa-file-pdf" title="PDF"></i>
+                        <i class="fas fa-print" title="Print"></i>
+                        <i class="fas fa-columns" title="Columns"></i>
+                    </div>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="table custom-table">
+                        <thead>
+                            <tr>
+                                <th>Purpose</th>
+                                <th>Description</th>
+                                <th class="text-right min-width-action">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Visit</td>
+                                <td>Visitor centers used to provide fairly basic information about the place, corporation or event they are celebrating, acting more as the entry way to a place. The role of the visitor center has been rapidly evolving over the past 10 years to become more of an experience and to tell the story of the place or brand it represents. Many have become destinations and experiences in their own right.</td>
+                                <td class="text-right action-btns">
+                                    <button class="btn btn-default btn-xs"><i class="fas fa-pencil-alt"></i></button>
+                                    <button class="btn btn-default btn-xs"><i class="fas fa-trash-alt"></i></button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Inquiry</td>
+                                <td>Inquiry is an approach to learning that involves a process of exploring the natural or material world, and that leads to asking questions, making discoveries, and testing those discoveries in the search for new understanding.</td>
+                                <td class="text-right action-btns">
+                                    <button class="btn btn-default btn-xs"><i class="fas fa-pencil-alt"></i></button>
+                                    <button class="btn btn-default btn-xs"><i class="fas fa-trash-alt"></i></button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Seminar</td>
+                                <td>A seminar may be defined as a gathering of people for the purpose of discussing a stated topic. Such gatherings are usually interactive sessions where the participants engage in discussions about the delineated topic.</td>
+                                <td class="text-right action-btns">
+                                    <button class="btn btn-default btn-xs"><i class="fas fa-pencil-alt"></i></button>
+                                    <button class="btn btn-default btn-xs"><i class="fas fa-trash-alt"></i></button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <div class="table-footer d-flex justify-content-between align-items-center mt-3">
+                    <span class="records-text">Records: 1 to 3 of 3</span>
+                    <div class="pagination-container">
+                        <button class="btn-pagination disabled">&lt;</button>
+                        <button class="btn-pagination active">1</button>
+                        <button class="btn-pagination disabled">&gt;</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,109 @@
+<div class="settings-container">
+  <!-- Left Sidebar: Settings Navigation -->
+  <app-settings-container></app-settings-container>
+
+  <!-- Center Content: Gateway Config -->
+  <div class="settings-content">
+    <div class="content-header">
+      <h2 class="content-title">Payment Methods</h2>
+    </div>
+
+    <div class="tabs-wrapper">
+      <button class="scroll-btn left">&lt;</button>
+      <div class="tabs-nav">
+        <button class="tab-item active">Paypal</button>
+        <button class="tab-item">Stripe</button>
+        <button class="tab-item">PayU</button>
+        <button class="tab-item">CCAvenue</button>
+        <button class="tab-item">InstaMojo</button>
+        <button class="tab-item">Paystack</button>
+        <button class="tab-item">Razorpay</button>
+        <button class="tab-item">Paytm</button>
+        <button class="tab-item">Midtrans</button>
+      </div>
+      <button class="scroll-btn right">&gt;</button>
+    </div>
+
+    <div class="tab-content">
+      <div class="gateway-layout">
+        <div class="gateway-form-section">
+          <form class="config-form">
+            <div class="form-group">
+              <label for="paypalUsername">Paypal Username <span class="required">*</span></label>
+              <input type="text" id="paypalUsername" name="paypalUsername">
+            </div>
+            <div class="form-group">
+              <label for="paypalPassword">Paypal Password <span class="required">*</span></label>
+              <input type="password" id="paypalPassword" name="paypalPassword">
+            </div>
+            <div class="form-group">
+              <label for="paypalSignature">Paypal Signature <span class="required">*</span></label>
+              <input type="text" id="paypalSignature" name="paypalSignature">
+            </div>
+            <div class="form-group radio-group">
+              <label>Processing Fees Type</label>
+              <div class="radio-options">
+                <label class="radio-label"><input type="radio" name="feesType" value="none" checked> None</label>
+                <label class="radio-label"><input type="radio" name="feesType" value="percentage"> Percentage (%)</label>
+                <label class="radio-label"><input type="radio" name="feesType" value="fix"> Fix Amount ($)</label>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="amount">Percentage/Fix Amount</label>
+              <input type="text" id="amount" name="amount">
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="save-btn">
+                <i class="icon-save"></i> Save
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <div class="gateway-info-section">
+          <div class="gateway-logo">
+             <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg" alt="PayPal">
+          </div>
+          <a href="https://www.paypal.com" class="gateway-link" target="_blank">https://www.paypal.com</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Right Sidebar: Gateway Selection -->
+  <div class="gateway-selection-sidebar">
+    <div class="sidebar-header">
+      <h3 class="sidebar-title">Select Payment Gateway</h3>
+    </div>
+    <div class="gateway-list">
+      <label class="gateway-option"><input type="radio" name="gateway" value="paypal"> Paypal</label>
+      <label class="gateway-option"><input type="radio" name="gateway" value="stripe"> Stripe</label>
+      <label class="gateway-option"><input type="radio" name="gateway" value="payu"> PayU</label>
+      <label class="gateway-option"><input type="radio" name="gateway" value="ccavenue"> CCAvenue</label>
+      <label class="gateway-option"><input type="radio" name="gateway" value="instamojo"> InstaMojo</label>
+      <label class="gateway-option"><input type="radio" name="gateway" value="paystack"> Paystack</label>
+      <label class="gateway-option active"><input type="radio" name="gateway" value="razorpay" checked> Razorpay</label>
+      <label class="gateway-option"><input type="radio" name="gateway" value="paytm"> Paytm</label>
+      <label class="gateway-option"><input type="radio" name="gateway" value="midtrans"> Midtrans</label>
+      <label class="gateway-option"><input type="radio" name="gateway" value="pesapal"> Pesapal</label>
+      <label class="gateway-option"><input type="radio" name="gateway" value="flutterwave"> Flutter Wave</label>
+      <label class="gateway-option"><input type="radio" name="gateway" value="ipayafrica"> iPay Africa</label>
+      <label class="gateway-option"><input type="radio" name="gateway" value="jazzcash"> JazzCash</label>
+      <label class="gateway-option"><input type="radio" name="gateway" value="billplz"> Billplz</label>
+      <label class="gateway-option"><input type="radio" name="gateway" value="sslcommerz"> SSLCommerz</label>
+      <label class="gateway-option"><input type="radio" name="gateway" value="walkingm"> Walkingm</label>
+      <label class="gateway-option"><input type="radio" name="gateway" value="payhere"> PayHere</label>
+      <label class="gateway-option"><input type="radio" name="gateway" value="onepay"> OnePay</label>
+      <label class="gateway-option"><input type="radio" name="gateway" value="mollie"> Mollie</label>
+      <label class="gateway-option"><input type="radio" name="gateway" value="cashfree"> Cashfree</label>
+      <label class="gateway-option"><input type="radio" name="gateway" value="payfast"> Payfast</label>
+      <label class="gateway-option"><input type="radio" name="gateway" value="toyyibpay"> ToyyibPay</label>
+      <label class="gateway-option"><input type="radio" name="gateway" value="2checkout"> 2checkout</label>
+      <label class="gateway-option"><input type="radio" name="gateway" value="skrill"> Skrill</label>
+      <label class="gateway-option"><input type="radio" name="gateway" value="none"> None</label>
+    </div>
+    <div class="sidebar-actions">
+      <button class="save-btn small">Save</button>
+    </div>
+  </div>
+</div>

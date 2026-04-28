@@ -1,0 +1,237 @@
+<div class="settings-container">
+    <!-- Left Column: Module Sidebar -->
+    <app-module-sidebar></app-module-sidebar>
+
+    <!-- Main Content Area -->
+    <div class="settings-content">
+        <div class="setting-card">
+            <div class="setting-card-header">
+                <h5>Charge Type List</h5>
+                <div class="header-actions">
+                    <button class="btn btn-primary add-btn">
+                        <i class="fas fa-plus"></i> Add Charge Type
+                    </button>
+                </div>
+            </div>
+
+            <div class="setting-card-body">
+                <!-- Table Controls (Search, Export) -->
+                <div class="table-controls">
+                    <div class="search-section">
+                        <input type="text" class="search-input" placeholder="Search...">
+                    </div>
+                    <div class="actions-section">
+                        <div class="export-options">
+                            <i class="fas fa-file-excel" title="Excel"></i>
+                            <i class="fas fa-file-csv" title="CSV"></i>
+                            <i class="fas fa-file-word" title="Word"></i>
+                            <i class="fas fa-file-pdf" title="PDF"></i>
+                            <i class="fas fa-print" title="Print"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Responsive Table -->
+                <div class="table-responsive">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Charge Type <i class="fas fa-caret-down"></i></th>
+                                <th>Appointment <i class="fas fa-caret-down"></i></th>
+                                <th>OPD <i class="fas fa-caret-down"></i></th>
+                                <th>IPD <i class="fas fa-caret-down"></i></th>
+                                <th>Pathology <i class="fas fa-caret-down"></i></th>
+                                <th>Radiology <i class="fas fa-caret-down"></i></th>
+                                <th>Blood Bank <i class="fas fa-caret-down"></i></th>
+                                <th>Ambulance <i class="fas fa-caret-down"></i></th>
+                                <th class="text-right">Action <i class="fas fa-caret-down"></i></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Appointment</td>
+                                <td><input type="checkbox" checked></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td class="text-right actions">
+                                    <i class="fas fa-pencil-alt edit-icon"></i>
+                                    <i class="fas fa-trash-alt delete-icon"></i>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>OPD</td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox" checked></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td class="text-right actions">
+                                    <i class="fas fa-pencil-alt edit-icon"></i>
+                                    <i class="fas fa-trash-alt delete-icon"></i>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>IPD</td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox" checked></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td class="text-right actions">
+                                    <i class="fas fa-pencil-alt edit-icon"></i>
+                                    <i class="fas fa-trash-alt delete-icon"></i>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Pathology</td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox" checked></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td class="text-right actions">
+                                    <i class="fas fa-pencil-alt edit-icon"></i>
+                                    <i class="fas fa-trash-alt delete-icon"></i>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Radiology</td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox" checked></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td class="text-right actions">
+                                    <i class="fas fa-pencil-alt edit-icon"></i>
+                                    <i class="fas fa-trash-alt delete-icon"></i>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Blood Bank</td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox" checked></td>
+                                <td><input type="checkbox"></td>
+                                <td class="text-right actions">
+                                    <i class="fas fa-pencil-alt edit-icon"></i>
+                                    <i class="fas fa-trash-alt delete-icon"></i>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Ambulance</td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox" checked></td>
+                                <td class="text-right actions">
+                                    <i class="fas fa-pencil-alt edit-icon"></i>
+                                    <i class="fas fa-trash-alt delete-icon"></i>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Procedures</td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox" checked></td>
+                                <td><input type="checkbox" checked></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td class="text-right actions">
+                                    <i class="fas fa-pencil-alt edit-icon"></i>
+                                    <i class="fas fa-trash-alt delete-icon"></i>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Investigations</td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox" checked></td>
+                                <td><input type="checkbox" checked></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td class="text-right actions">
+                                    <i class="fas fa-pencil-alt edit-icon"></i>
+                                    <i class="fas fa-trash-alt delete-icon"></i>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Supplier</td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox" checked></td>
+                                <td><input type="checkbox" checked></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td class="text-right actions">
+                                    <i class="fas fa-pencil-alt edit-icon"></i>
+                                    <i class="fas fa-trash-alt delete-icon"></i>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Operations</td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox" checked></td>
+                                <td><input type="checkbox" checked></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td><input type="checkbox"></td>
+                                <td class="text-right actions">
+                                    <i class="fas fa-pencil-alt edit-icon"></i>
+                                    <i class="fas fa-trash-alt delete-icon"></i>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Others</td>
+                                <td><input type="checkbox" checked></td>
+                                <td><input type="checkbox" checked></td>
+                                <td><input type="checkbox" checked></td>
+                                <td><input type="checkbox" checked></td>
+                                <td><input type="checkbox" checked></td>
+                                <td><input type="checkbox" checked></td>
+                                <td><input type="checkbox" checked></td>
+                                <td class="text-right actions">
+                                    <i class="fas fa-pencil-alt edit-icon"></i>
+                                    <i class="fas fa-trash-alt delete-icon"></i>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Table Footer -->
+                <div class="table-footer">
+                    <div class="records-info">
+                        Records: 1 to 12 of 12
+                    </div>
+                    <div class="pagination">
+                        <i class="fas fa-chevron-left"></i>
+                        <span class="active-page">1</span>
+                        <i class="fas fa-chevron-right"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

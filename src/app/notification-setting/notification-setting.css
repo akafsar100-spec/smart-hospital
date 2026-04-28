@@ -1,0 +1,191 @@
+.settings-container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    position: relative;
+    align-items: flex-start;
+}
+
+.settings-list {
+    width: 250px;
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 4px;
+}
+
+.settings-list-item {
+    padding: 12px 15px;
+    border-bottom: 1px solid #eee;
+    color: #666;
+    text-decoration: none;
+    display: block;
+    font-size: 14px;
+}
+
+.settings-list-item:last-child {
+    border-bottom: none;
+}
+
+.settings-list-item.active {
+    color: #3598dc;
+    font-weight: 500;
+    border-left: 3px solid #3598dc;
+}
+
+.settings-content {
+    flex: 1;
+}
+
+.setting-card {
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.setting-card-header {
+    padding: 15px;
+    border-bottom: 1px solid #f4f4f4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.setting-card-header h5 {
+    margin: 0;
+    font-size: 16px;
+    color: #333;
+    font-weight: 400;
+}
+
+.setting-card-body {
+    padding: 20px;
+}
+
+.notification-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.notification-table th {
+    text-align: left;
+    padding: 12px 10px;
+    font-weight: 600;
+    color: #333;
+    border-bottom: 2px solid #dee2e6;
+    font-size: 13px;
+}
+
+.notification-table td {
+    padding: 12px 10px;
+    border-bottom: 1px solid #eee;
+    vertical-align: top;
+}
+
+.notification-table tr:hover {
+    background-color: #fafafa;
+}
+
+.event-name {
+    color: #333;
+    font-weight: 400;
+}
+
+.checkbox-group {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.checkbox-item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.checkbox-item input[type="checkbox"] {
+    width: 14px;
+    height: 14px;
+    accent-color: #3598dc;
+    cursor: pointer;
+}
+
+.checkbox-item label {
+    color: #555;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.sample-message {
+    color: #555;
+    line-height: 1.5;
+    font-size: 12px;
+    max-width: 300px;
+}
+
+.sample-message a {
+    color: #3598dc;
+    text-decoration: none;
+}
+
+.sample-message a:hover {
+    text-decoration: underline;
+}
+
+.edit-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    background-color: #3598dc;
+    color: #fff;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    margin-top: 5px;
+    font-size: 11px;
+}
+
+.edit-btn:hover {
+    background-color: #2980b9;
+}
+
+.edit-btn svg {
+    width: 12px;
+    height: 12px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 6px 12px;
+    margin-bottom: 0;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.42857143;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: middle;
+    cursor: pointer;
+    border: 1px solid transparent;
+    border-radius: 3px;
+}
+
+.btn-primary.btn-save {
+    background-color: #3598dc;
+    border-color: #3598dc;
+    color: #fff;
+    padding: 8px 15px;
+    font-size: 14px;
+}
+
+.template-id {
+    color: #888;
+    font-size: 12px;
+}
+
+.text-right {
+    text-align: right;
+    padding-right: 20px;
+}

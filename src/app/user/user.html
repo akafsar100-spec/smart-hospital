@@ -1,0 +1,125 @@
+<div class="settings-container">
+    <!-- Settings Sidebar -->
+    <app-settings-container></app-settings-container>
+
+    <!-- Users Content -->
+    <div class="settings-content">
+            <div class="card">
+                <div class="card-header d-flex justify-content-between align-items-center">
+                    <h5 class="card-title">Users</h5>
+                    <div class="header-btns">
+                        <button class="btn btn-sm btn-outline-primary active">Patient</button>
+                        <button class="btn btn-sm btn-outline-primary">Staff</button>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <div class="table-header d-flex justify-content-between align-items-center">
+                        <div class="search-box">
+                            <input type="text" class="form-control" placeholder="Search...">
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <select class="form-control form-control-sm mr-2" style="width: 70px;">
+                                <option>100</option>
+                            </select>
+                            <div class="export-icons">
+                                <i class="fas fa-copy" title="Copy"></i>
+                                <i class="fas fa-file-excel" title="Excel"></i>
+                                <i class="fas fa-file-csv" title="CSV"></i>
+                                <i class="fas fa-file-pdf" title="PDF"></i>
+                                <i class="fas fa-print" title="Print"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="table-responsive">
+                        <table class="table">
+                            <thead>
+                                <tr>
+                                    <th>Patient Id <i class="fas fa-caret-down"></i></th>
+                                    <th>Name <i class="fas fa-caret-down"></i></th>
+                                    <th>Username <i class="fas fa-caret-down"></i></th>
+                                    <th>Mobile Number <i class="fas fa-caret-down"></i></th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>1</td>
+                                    <td>Olivier Thomas</td>
+                                    <td>pat1</td>
+                                    <td>7006541220</td>
+                                    <td>
+                                        <label class="switch">
+                                            <input type="checkbox" checked>
+                                            <span class="slider round"></span>
+                                        </label>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>2</td>
+                                    <td>John Marshall</td>
+                                    <td>pat2</td>
+                                    <td>8956475622</td>
+                                    <td>
+                                        <label class="switch">
+                                            <input type="checkbox" checked>
+                                            <span class="slider round"></span>
+                                        </label>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>5</td>
+                                    <td>Manu</td>
+                                    <td>pat5</td>
+                                    <td></td>
+                                    <td>
+                                        <label class="switch">
+                                            <input type="checkbox" checked>
+                                            <span class="slider round"></span>
+                                        </label>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>101</td>
+                                    <td>Maria Taylor</td>
+                                    <td>pat101</td>
+                                    <td>7686540042</td>
+                                    <td>
+                                        <label class="switch">
+                                            <input type="checkbox" checked>
+                                            <span class="slider round"></span>
+                                        </label>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>300</td>
+                                    <td>Mahima Shinde</td>
+                                    <td>pat300</td>
+                                    <td>8889101154</td>
+                                    <td>
+                                        <label class="switch">
+                                            <input type="checkbox" checked>
+                                            <span class="slider round"></span>
+                                        </label>
+                                    </td>
+                                </tr>
+                                <!-- More records would go here to match scrolling screenshot -->
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="table-footer d-flex justify-content-between align-items-center">
+                        <div class="records-info">Records: 1 to 100 of 3113</div>
+                        <nav>
+                            <ul class="pagination pagination-sm">
+                                <li class="page-item disabled"><a class="page-link" href="#"><i class="fas fa-angle-left"></i></a></li>
+                                <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                                <li class="page-item"><a class="page-link" href="#">2</a></li>
+                                <li class="page-item"><a class="page-link" href="#"><i class="fas fa-angle-right"></i></a></li>
+                            </ul>
+                        </nav>
+        </div>
+    </div>
+</div>
+    </div>
+</div>

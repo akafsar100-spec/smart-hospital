@@ -1,0 +1,153 @@
+<nav id="sidebar">
+    <div class="sidebar-header">
+
+        <img src="../../SM-image.png" class="brand-text">
+
+    </div>
+
+    <ul class="list-unstyled components">
+        <li class="active">
+            <a href="#"><i class="fas fa-tv"></i> <span>Dashboard</span></a>
+        </li>
+        <li>
+            <a href="#"><i class="fas fa-user-injured"></i> <span>Patient</span></a>
+        </li>
+        <li>
+            <a href="#"><i class="fas fa-file-invoice-dollar"></i> <span>Billing</span></a>
+        </li>
+        <li>
+            <a href="#" [routerLink]="['/main/a']"><i class="fas fa-calendar-check"></i> <span>Appointment</span></a>
+        </li>
+        <li>
+            <a href="#"><i class="fas fa-stethoscope"></i> <span>OPD - Out Patient</span></a>
+        </li>
+        <li>
+            <a href="#"><i class="fas fa-bed"></i> <span>IPD - In Patient</span></a>
+        </li>
+        <li>
+            <a href="#"><i class="fas fa-mortar-pestle"></i> <span>Pharmacy</span></a>
+        </li>
+        <li>
+            <a href="#"><i class="fas fa-flask"></i> <span>Pathology</span></a>
+        </li>
+        <li>
+            <a href="#"><i class="fas fa-x-ray"></i> <span>Radiology</span></a>
+        </li>
+        <li>
+            <a href="#"><i class="fas fa-droplet"></i> <span>Blood Bank</span></a>
+        </li>
+        <li>
+            <a href="#"><i class="fas fa-ambulance"></i> <span>Ambulance</span></a>
+        </li>
+        <li>
+            <a href="#"><i class="fas fa-hospital"></i> <span>Front Office</span></a>
+        </li>
+        <li>
+            <a href="#"><i class="fas fa-cake-candles"></i> <span>Birth & Death Record</span> <i
+                    class="fas fa-angle-left pull-right" style="margin-left: auto;"></i></a>
+        </li>
+        <li>
+            <a href="#"><i class="fas fa-code-branch"></i> <span>Multi Branch</span> <i
+                    class="fas fa-angle-left pull-right" style="margin-left: auto;"></i></a>
+        </li>
+        <li>
+            <a href="#"><i class="fas fa-users"></i> <span>Human Resource</span></a>
+        </li>
+        <li>
+            <a href="#"><i class="fas fa-qrcode"></i> <span>QR Code Attendance</span></a>
+        </li>
+        <li>
+            <a href="#"><i class="fas fa-calendar-day"></i> <span>Duty Roster</span></a>
+        </li>
+        <li>
+            <a href="#"><i class="fas fa-calendar-alt"></i> <span>Annual Calendar</span></a>
+        </li>
+        <li>
+            <a href="#"><i class="fas fa-user-friends"></i> <span>Referral</span></a>
+        </li>
+        <li>
+            <a href="#"><i class="fas fa-hand-holding-medical"></i> <span>TPA Management</span></a>
+        </li>
+        <li>
+            <a href="#"><i class="fas fa-coins"></i> <span>Finance</span></a>
+        </li>
+        <li>
+            <a href="#"><i class="fas fa-envelope"></i> <span>Messaging</span></a>
+        </li>
+        <li>
+            <a href="#"><i class="fas fa-boxes"></i> <span>Inventory</span></a>
+        </li>
+        <li>
+            <a href="#" [routerLink]="['/main/fo']"><i class="fas fa-download"></i> <span>Download Center</span></a>
+        </li>
+        <li>
+            <a href="javascript:void(0)" [routerLink]="['/main/fo']"><i class="fa-solid fa-user"></i> Front Office</a>
+
+
+        </li>
+        <li>
+            <a href="#"><i class="fas fa-certificate"></i> <span>Certificate</span></a>
+        </li>
+        <li>
+            <a href="#"><i class="fas fa-window-restore"></i> <span>Front CMS</span></a>
+        </li>
+        <li>
+            <a href="#"><i class="fas fa-video"></i> <span>Live Consultation</span></a>
+        </li>
+        <li class="dropdown-item">
+            <a href="javascript:void(0)" (click)="toggleSubMenu('reports', $event)">
+                <i class="fas fa-file-alt"></i> <span>Reports</span>
+                <i class="fas fa-angle-left pull-right toggle-icon" style="margin-left: auto;"></i>
+            </a>
+            <ul class="list-unstyled collapse-menu" [ngClass]="{'show': isSubMenuOpen('reports')}" id="reportsSubMenu">
+                <li><a href="#"><i class="fas fa-angle-right"></i> Finance</a></li>
+                <li><a href="#"><i class="fas fa-angle-right"></i> Appointment</a></li>
+                <li><a href="#"><i class="fas fa-angle-right"></i> OPD</a></li>
+                <li><a href="#"><i class="fas fa-angle-right"></i> IPD</a></li>
+                <li><a href="#"><i class="fas fa-angle-right"></i> Pharmacy</a></li>
+                <li><a href="#"><i class="fas fa-angle-right"></i> Pathology</a></li>
+                <li><a href="#"><i class="fas fa-angle-right"></i> Radiology</a></li>
+                <li><a href="#"><i class="fas fa-angle-right"></i> Blood Bank</a></li>
+                <li><a href="#"><i class="fas fa-angle-right"></i> Ambulance</a></li>
+                <li><a href="#"><i class="fas fa-angle-right"></i> Birth Death</a></li>
+                <li><a href="#"><i class="fas fa-angle-right"></i> Human Resource</a></li>
+                <li><a href="#"><i class="fas fa-angle-right"></i> TPA</a></li>
+                <li><a href="#"><i class="fas fa-angle-right"></i> Inventory</a></li>
+                <li><a href="#"><i class="fas fa-angle-right"></i> Live Consultation</a></li>
+                <li><a href="#"><i class="fas fa-angle-right"></i> Log</a></li>
+                <li><a href="#"><i class="fas fa-angle-right"></i> OT</a></li>
+                <li><a href="#"><i class="fas fa-angle-right"></i> Patient</a></li>
+            </ul>
+        </li>
+        <li class="dropdown-item">
+            <a href="javascript:void(0)" (click)="toggleSubMenu('setup', $event)">
+                <i class="fas fa-cog"></i> <span>Setup</span>
+                <i class="fas fa-angle-left pull-right toggle-icon" style="margin-left: auto;"></i>
+            </a>
+            <ul class="list-unstyled collapse-menu" [ngClass]="{'show': isSubMenuOpen('setup')}" id="setupSubMenu">
+                <li><a href="#" [routerLink]="['/main/gs']"><i class="fas fa-angle-right"></i> Settings</a></li>
+                <li><a href="#" [routerLink]="['/main/chrg']"><i class="fas fa-angle-right"></i> Hospital Charges</a>
+                </li>
+                <li><a href="#" [routerLink]="['/main/bedstatus']"><i class="fas fa-angle-right"></i> Bed</a></li>
+                <li><a href="#" [routerLink]="['/main/phf']"><i class="fas fa-angle-right"></i> Print Header Footer</a>
+                </li>
+                <li><a href="#" [routerLink]="['/main/fo-purpose']"><i class="fas fa-angle-right"></i> Front Office</a>
+                </li>
+                <li><a href="#"><i class="fas fa-angle-right"></i> Operations</a></li>
+                <li><a href="#"><i class="fas fa-angle-right"></i> Pharmacy</a></li>
+                <li><a href="#"><i class="fas fa-angle-right"></i> Pathology</a></li>
+                <li><a href="#"><i class="fas fa-angle-right"></i> Radiology</a></li>
+                <li><a href="#"><i class="fas fa-angle-right"></i> Blood Bank</a></li>
+                <li><a href="#"><i class="fas fa-angle-right"></i> Symptoms</a></li>
+                <li><a href="#"><i class="fas fa-angle-right"></i> Findings</a></li>
+                <li><a href="#"><i class="fas fa-angle-right"></i> Vitals</a></li>
+                <li><a href="#"><i class="fas fa-angle-right"></i> Zoom Setting</a></li>
+                <li><a href="#"><i class="fas fa-angle-right"></i> Finance</a></li>
+                <li><a href="#"><i class="fas fa-angle-right"></i> Human Resource</a></li>
+                <li><a href="#"><i class="fas fa-angle-right"></i> Referral</a></li>
+                <li><a href="#"><i class="fas fa-angle-right"></i> Appointment</a></li>
+                <li><a href="#"><i class="fas fa-angle-right"></i> Inventory</a></li>
+            </ul>
+        </li>
+    </ul>
+</nav>

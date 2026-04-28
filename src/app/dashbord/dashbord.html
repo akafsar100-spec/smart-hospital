@@ -1,0 +1,389 @@
+<div class="main-body">
+
+    <!-- Notice Board (Alerts) -->
+    <div class="notice-board">
+        <div class="notice-item alert-info"
+            style="background: #d9edf7; border: 1px solid #bce8f1; color: #31708f; padding: 5px 10px; margin-bottom: 2px; font-size: 11px;">
+            Doctor Schedule Update <span class="close" style="float: right;">×</span>
+        </div>
+        <div class="notice-item alert-info"
+            style="background: #d9edf7; border: 1px solid #bce8f1; color: #31708f; padding: 5px 10px; margin-bottom: 2px; font-size: 11px;">
+            General Message <span class="close" style="float: right;">×</span>
+        </div>
+        <div class="notice-item alert-info"
+            style="background: #d9edf7; border: 1px solid #bce8f1; color: #31708f; padding: 5px 10px; margin-bottom: 2px; font-size: 11px;">
+            Children's eye health and safety program <span class="close" style="float: right;">×</span>
+        </div>
+        <div class="notice-item alert-info"
+            style="background: #d9edf7; border: 1px solid #bce8f1; color: #31708f; padding: 5px 10px; margin-bottom: 2px; font-size: 11px;">
+            Free Dental Check Up & Awareness Camp <span class="close" style="float: right;">×</span>
+        </div>
+        <div class="notice-item alert-info"
+            style="background: #d9edf7; border: 1px solid #bce8f1; color: #31708f; padding: 5px 10px; margin-bottom: 2px; font-size: 11px;">
+            Doctor's Meeting <span class="close" style="float: right;">×</span>
+        </div>
+    </div>
+
+    <!-- Stats Cards Grid -->
+    <div class="stats-grid">
+        <div class="card stat-card bg-green">
+            <div class="icon"><i class="fas fa-stethoscope"></i></div>
+            <div class="info">
+                <h6>OPD Income</h6>
+                <h3>$4,115.47</h3>
+            </div>
+        </div>
+        <div class="card stat-card bg-green">
+            <div class="icon"><i class="fas fa-bed"></i></div>
+            <div class="info">
+                <h6>IPD Income</h6>
+                <h3>$752.90</h3>
+            </div>
+        </div>
+        <div class="card stat-card bg-green">
+            <div class="icon"><i class="fas fa-mortar-pestle"></i></div>
+            <div class="info">
+                <h6>Pharmacy Income</h6>
+                <h3>$2,385.27</h3>
+            </div>
+        </div>
+        <div class="card stat-card bg-green">
+            <div class="icon"><i class="fas fa-flask"></i></div>
+            <div class="info">
+                <h6>Pathology Income</h6>
+                <h3>$2,761.20</h3>
+            </div>
+        </div>
+        <div class="card stat-card bg-green">
+            <div class="icon"><i class="fas fa-x-ray"></i></div>
+            <div class="info">
+                <h6>Radiology Income</h6>
+                <h3>$3,088.80</h3>
+            </div>
+        </div>
+        <div class="card stat-card bg-green">
+            <div class="icon"><i class="fas fa-tint"></i></div>
+            <div class="info">
+                <h6>Blood Bank Income</h6>
+                <h3>$2,205.50</h3>
+            </div>
+        </div>
+        <div class="card stat-card bg-green">
+            <div class="icon"><i class="fas fa-ambulance"></i></div>
+            <div class="info">
+                <h6>Ambulance Income</h6>
+                <h3>$1,269.75</h3>
+            </div>
+        </div>
+        <div class="card stat-card bg-green">
+            <div class="icon"><i class="fas fa-money-bill-wave"></i></div>
+            <div class="info">
+                <h6>General Income</h6>
+                <h3>$950.00</h3>
+            </div>
+        </div>
+        <div class="card stat-card bg-red">
+            <div class="icon"><i class="fas fa-file-invoice-dollar"></i></div>
+            <div class="info">
+                <h6>Expenses</h6>
+                <h3>$265,050.00</h3>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Row 1: Charts -->
+    <div class="dashboard-row charts-row">
+        <div class="chart-col-left">
+            <div class="chart-container">
+                <div class="chart-header">
+                    <h5>Yearly Income & Expense</h5>
+                    <div class="chart-tools">
+                        <button class="btn-tool"><i class="fas fa-minus"></i></button>
+                        <button class="btn-tool"><i class="fas fa-times"></i></button>
+                    </div>
+                </div>
+                <div class="chart-body" style="height: 250px;">
+                    <canvas id="yearlyChart"></canvas>
+                </div>
+            </div>
+        </div>
+        <div class="chart-col-right">
+            <div class="chart-container">
+                <div class="chart-header">
+                    <h5>Monthly Income Overview</h5>
+                    <div class="chart-tools">
+                        <button class="btn-tool"><i class="fas fa-minus"></i></button>
+                        <button class="btn-tool"><i class="fas fa-times"></i></button>
+                    </div>
+                </div>
+                <div class="chart-body" style="height: 250px;">
+                    <canvas id="monthlyChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="dashboard-row calendar-staff-row">
+        <!-- Calendar Section -->
+        <div class="calendar-col">
+            <div class="card calendar-card">
+                <div class="chart-header">
+                    <h5>Calendar</h5>
+                    <div class="chart-tools">
+                        <button class="btn-tool"><i class="fas fa-minus"></i></button>
+                        <button class="btn-tool"><i class="fas fa-times"></i></button>
+                    </div>
+                </div>
+                <div class="calendar-header">
+                    <div class="btn-group">
+                        <button class="btn btn-sm btn-default"><i class="fas fa-chevron-left"></i></button>
+                        <button class="btn btn-sm btn-default"><i class="fas fa-chevron-right"></i></button>
+                        <button class="btn btn-sm btn-default">Today</button>
+                    </div>
+                    <h4>February 8 — 14 2026</h4>
+                    <div class="btn-group">
+                        <button class="btn btn-sm btn-default">Month</button>
+                        <button class="btn btn-sm btn-default active">Week</button>
+                        <button class="btn btn-sm btn-default">Day</button>
+                    </div>
+                </div>
+                <div class="calendar-table-wrapper">
+                    <table class="calendar-table">
+                        <thead>
+                            <tr>
+                                <th style="width: 50px;"></th>
+                                <th>Sun 2/8</th>
+                                <th>Mon 2/9</th>
+                                <th style="background: #fcf8e3;">Tue 2/10</th>
+                                <th>Wed 2/11</th>
+                                <th>Thu 2/12</th>
+                                <th>Fri 2/13</th>
+                                <th>Sat 2/14</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="time-label">all-day</td>
+                                <td></td>
+                                <td></td>
+                                <td style="background: #fcf8e3;"></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td class="time-label">6am</td>
+                                <td></td>
+                                <td></td>
+                                <td style="background: #fcf8e3;"></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td class="time-label">7am</td>
+                                <td></td>
+                                <td></td>
+                                <td style="background: #fcf8e3;"></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td class="time-label">8am</td>
+                                <td></td>
+                                <td></td>
+                                <td style="background: #fcf8e3;"></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td class="time-label">9am</td>
+                                <td></td>
+                                <td></td>
+                                <td style="background: #fcf8e3;"></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td class="time-label">10am</td>
+                                <td></td>
+                                <td></td>
+                                <td style="background: #fcf8e3;"></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td class="time-label">11am</td>
+                                <td></td>
+                                <td></td>
+                                <td style="background: #fcf8e3;"></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td class="time-label">12am</td>
+                                <td></td>
+                                <td></td>
+                                <td style="background: #fcf8e3;"></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td class="time-label">1pm</td>
+                                <td></td>
+                                <td></td>
+                                <td style="background: #fcf8e3;"></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td class="time-label">2pm</td>
+                                <td></td>
+                                <td></td>
+                                <td style="background: #fcf8e3;"></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td class="time-label">3pm</td>
+                                <td></td>
+                                <td></td>
+                                <td style="background: #fcf8e3;"></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td class="time-label">4pm</td>
+                                <td></td>
+                                <td></td>
+                                <td style="background: #fcf8e3;"></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td class="time-label">5pm</td>
+                                <td></td>
+                                <td></td>
+                                <td style="background: #fcf8e3;"></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td class="time-label">6pm</td>
+                                <td></td>
+                                <td></td>
+                                <td style="background: #fcf8e3;"></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td class="time-label">7pm</td>
+                                <td></td>
+                                <td></td>
+                                <td style="background: #fcf8e3;"></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- Staff Counts -->
+        <div class="staff-col">
+            <div class="card staff-card">
+                <i class="fas fa-user-tie staff-icon"></i>
+                <div class="staff-info">
+                    <p>Admin</p>
+                    <h3>1</h3>
+                </div>
+            </div>
+            <div class="card staff-card">
+                <i class="fas fa-user-tie staff-icon"></i>
+                <div class="staff-info">
+                    <p>Accountant</p>
+                    <h3>1</h3>
+                </div>
+            </div>
+            <div class="card staff-card">
+                <i class="fas fa-user-md staff-icon"></i>
+                <div class="staff-info">
+                    <p>Doctor</p>
+                    <h3>4</h3>
+                </div>
+            </div>
+            <div class="card staff-card">
+                <i class="fas fa-pills staff-icon"></i>
+                <div class="staff-info">
+                    <p>Pharmacist</p>
+                    <h3>1</h3>
+                </div>
+            </div>
+            <div class="card staff-card">
+                <i class="fas fa-microscope staff-icon"></i>
+                <div class="staff-info">
+                    <p>Pathologist</p>
+                    <h3>1</h3>
+                </div>
+            </div>
+            <div class="card staff-card">
+                <i class="fas fa-x-ray staff-icon"></i>
+                <div class="staff-info">
+                    <p>Radiologist</p>
+                    <h3>1</h3>
+                </div>
+            </div>
+            <div class="card staff-card">
+                <i class="fas fa-user-shield staff-icon"></i>
+                <div class="staff-info">
+                    <p>Super Admin</p>
+                    <h3>1</h3>
+                </div>
+            </div>
+            <div class="card staff-card">
+                <i class="fas fa-user-tag staff-icon"></i>
+                <div class="staff-info">
+                    <p>Receptionist</p>
+                    <h3>1</h3>
+                </div>
+            </div>
+            <div class="card staff-card">
+                <i class="fas fa-user-nurse staff-icon"></i>
+                <div class="staff-info">
+                    <p>Nurse</p>
+                    <h3>2</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>

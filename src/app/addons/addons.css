@@ -1,0 +1,226 @@
+.settings-container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    align-items: flex-start;
+}
+
+.settings-content {
+    flex: 1;
+}
+
+.setting-card {
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.setting-card-header {
+    padding: 15px 20px;
+    border-bottom: 1px solid #f4f4f4;
+}
+
+.setting-card-header h5 {
+    margin: 0;
+    font-size: 16px;
+    color: #333;
+    font-weight: 400;
+}
+
+.setting-card-body {
+    padding: 20px;
+}
+
+.upload-area-container {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+    align-items: center;
+}
+
+.drop-zone {
+    flex: 1;
+    border: 2px dashed #ddd;
+    border-radius: 4px;
+    padding: 12px 15px;
+    color: #888;
+    background: #fdfdfd;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.drop-zone i {
+    color: #888;
+    margin-right: 5px;
+    font-size: 16px;
+}
+
+.btn-upload {
+    background-color: #3598dc;
+    border-color: #3598dc;
+    color: #fff;
+    padding: 8px 30px;
+    font-size: 14px;
+    height: 48px;
+    line-height: normal;
+}
+
+.addons-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    align-items: stretch;
+}
+
+.addon-card {
+    display: flex;
+    align-items: stretch;
+    border: 1px solid #ddd;
+    background: #fff;
+    border-radius: 4px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+
+.addon-card-left {
+    width: 90px;
+    padding: 20px 10px;
+    border-right: 1px solid #eee;
+    flex-shrink: 0;
+}
+
+.icon-box {
+    width: 50px;
+    height: 50px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    position: relative;
+}
+
+.icon-box .puzzle-plus, 
+.icon-box .puzzle-lock, 
+.icon-box .puzzle-qr {
+    position: absolute;
+    bottom: 4px;
+    right: 4px;
+    font-size: 12px;
+    font-weight: 900;
+    line-height: 1;
+}
+
+.puzzle-plus { color: #d9534f; }
+.puzzle-lock { color: #e08e0b; }
+.puzzle-qr { color: #fff; background: #e56598; border-radius: 2px; padding: 1px; }
+
+.bg-primary { background-color: #3598dc !important; }
+.bg-success { background-color: #aedb29 !important; }
+.bg-secondary { background-color: #e56598 !important; }
+
+.version-text {
+    font-size: 13px;
+    color: #888;
+    line-height: 1.2;
+}
+
+.addon-card-right {
+    padding: 20px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.addon-title {
+    color: #3598dc;
+    font-size: 14px;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.addon-desc {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 20px;
+    line-height: 1.6;
+    flex-grow: 1;
+}
+
+.addon-actions {
+    display: flex;
+    gap: 5px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.5;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: middle;
+    cursor: pointer;
+    border: 1px solid transparent;
+    border-radius: 3px;
+}
+
+.register-btn {
+    background-color: #f39c12;
+    border-color: #e08e0b;
+    color: #fff;
+    padding: 2px 8px;
+    font-size: 12px;
+}
+
+.uninstall-btn {
+    background-color: #d9534f;
+    border-color: #d43f3a;
+    color: #fff;
+    padding: 2px 8px;
+    font-size: 12px;
+}
+
+.text-white { color: #fff !important; }
+
+.pagination-container {
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+}
+
+.pagination {
+    margin: 0;
+    display: flex;
+    border-radius: 4px;
+    list-style: none;
+    padding-left: 0;
+}
+
+.page-item .page-link {
+    position: relative;
+    display: block;
+    padding: 5px 12px;
+    margin-left: -1px;
+    line-height: 1.5;
+    color: #666;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.page-item.active .page-link {
+    z-index: 2;
+    color: #777;
+    background-color: #eee;
+    border-color: #ddd;
+}
+
+.page-item.disabled .page-link {
+    color: #999;
+    pointer-events: none;
+    cursor: not-allowed;
+    background-color: #fff;
+    border-color: #ddd;
+}

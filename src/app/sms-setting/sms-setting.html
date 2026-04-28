@@ -1,0 +1,76 @@
+<div class="settings-container">
+    <!-- Left Column: Settings Sidebar -->
+    <app-settings-container></app-settings-container>
+
+    <!-- Right Column: Settings Content -->
+    <div class="settings-content">
+        <div class="setting-card">
+            <div class="setting-card-header">
+                <h5>SMS Setting</h5>
+            </div>
+            <div class="setting-card-body">
+                <div class="tabs-wrapper">
+                    <button class="scroll-btn left">&lt;</button>
+                    <div class="tabs-nav">
+                        <button class="tab-item active">Clickatell SMS Gateway</button>
+                        <button class="tab-item">Twilio SMS Gateway</button>
+                        <button class="tab-item">MSG91</button>
+                        <button class="tab-item">Text Local</button>
+                        <button class="tab-item">SMS Country</button>
+                        <button class="tab-item">Bulk SMS</button>
+                        <button class="tab-item">Mobireach</button>
+                        <button class="tab-item">Nexmo</button>
+                        <button class="tab-item">Africas Talking</button>
+                    </div>
+                    <button class="scroll-btn right">&gt;</button>
+                </div>
+
+                <div class="tab-content">
+                    <div class="gateway-config">
+                        <form class="config-form">
+                            <div class="form-row">
+                                <div class="form-group col-md-12">
+                                    <label for="username">Clickatell Username <span class="text-danger">*</span></label>
+                                    <input type="text" id="username" name="username" class="form-control">
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group col-md-12">
+                                    <label for="password">Clickatell Password <span class="text-danger">*</span></label>
+                                    <input type="password" id="password" name="password" class="form-control">
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group col-md-12">
+                                    <label for="apiKey">Clickatell Api Key <span class="text-danger">*</span></label>
+                                    <input type="text" id="apiKey" name="apiKey" class="form-control">
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group col-md-6">
+                                    <label for="status">Status</label>
+                                    <select id="status" name="status" class="form-control">
+                                        <option value="disabled">Disabled</option>
+                                        <option value="enabled">Enabled</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group text-right">
+                                <button type="submit" class="btn btn-primary btn-save">
+                                    <i class="fas fa-check-circle"></i> Save
+                                </button>
+                            </div>
+                        </form>
+
+                        <div class="gateway-info">
+                            <div class="gateway-logo">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Clickatell_Logo_2022.svg/320px-Clickatell_Logo_2022.svg.png" alt="Clickatell Logo">
+                            </div>
+                            <a href="https://www.clickatell.com" class="gateway-link" target="_blank">https://www.clickatell.com</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

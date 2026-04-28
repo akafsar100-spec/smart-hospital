@@ -1,0 +1,57 @@
+<div class="settings-container">
+    <!-- Sidebar -->
+    <app-phf-sidebar></app-phf-sidebar>
+    <!-- Main Content Area -->
+    <div class="settings-content">
+        <div class="setting-card">
+            <div class="setting-card-header">
+                <h5>IPD Prescription Header Footer</h5>
+            </div>
+
+            <div class="setting-card-body">
+                <div class="form-group mb-15">
+                    <label class="form-label">Header Image(2230px X 300px)</label>
+                    <div class="file-drop-area" (click)="fileInput.click()">
+                        <input type="file" #fileInput style="display: none;" (change)="onFileSelected($event)" accept="image/*">
+                        <ng-container *ngIf="!selectedImage">
+                            <i class="fas fa-cloud-upload-alt"></i> <span>Drop a file here or click</span>
+                        </ng-container>
+                        <div *ngIf="selectedImage" class="preview-wrapper">
+                            <img [src]="selectedImage" class="img-preview" alt="Preview">
+                            <button class="remove-img-btn" (click)="$event.stopPropagation(); selectedImage = null; fileInput.value = ''">
+                                Remove
+                            </button>
+                        </div>
+                    </div>
+                    <div class="file-attached">
+                        <i class="far fa-trash-alt trash-icon" (click)="$event.stopPropagation(); selectedImage = null; fileInput.value = ''"></i> <span class="file-link">uploads/printing/3.jpg</span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">Footer Content</label>
+                    <div class="editor-container">
+                        <div class="editor-toolbar">
+                            <button class="toolbar-btn text-normal"><span class="large-A">A</span> Normal text <i class="fas fa-caret-down"></i></button>
+                            <button class="toolbar-btn font-bold">Bold</button>
+                            <button class="toolbar-btn font-italic">Italic</button>
+                            <button class="toolbar-btn font-underline">Underline</button>
+                            <button class="toolbar-btn font-small">Small</button>
+                            <button class="toolbar-btn icon-btn"><i class="fas fa-quote-left"></i></button>
+                            <button class="toolbar-btn icon-btn"><i class="fas fa-list-ul"></i></button>
+                            <button class="toolbar-btn icon-btn"><i class="fas fa-list-ol"></i></button>
+                            <button class="toolbar-btn icon-btn"><i class="fas fa-outdent"></i></button>
+                            <button class="toolbar-btn icon-btn"><i class="fas fa-indent"></i></button>
+                            <button class="toolbar-btn icon-btn"><i class="fas fa-share"></i></button>
+                        </div>
+                        <textarea class="editor-textarea">This invoice is printed electronically, so no signature is required</textarea>
+                    </div>
+                </div>
+
+                <div class="form-actions border-top">
+                    <button class="btn-save"><i class="fas fa-check-circle"></i> Save</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

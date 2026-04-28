@@ -1,0 +1,111 @@
+<!-- Main Content -->
+<div class="main-body" style="margin-top: 0px;">
+    <div class="settings-container">
+        <!-- Left Column: Settings Sidebar -->
+        <app-settings-container></app-settings-container>
+
+        <!-- Right Column: Settings Content -->
+        <div class="settings-content">
+            <!-- Card 1: Biometric Attendance Setting -->
+            <div class="setting-card">
+                <div class="setting-card-header">
+                    <h5>Biometric Attendance Setting</h5>
+                </div>
+                <div class="setting-card-body">
+                    <div class="form-row-custom">
+                        <div class="form-label-custom">Biometric Attendance</div>
+                        <div style="display: flex; gap: 20px;">
+                            <label style="display: flex; align-items: center; gap: 5px;">
+                                <input type="radio" name="biometric" checked> Disabled
+                            </label>
+                            <label style="display: flex; align-items: center; gap: 5px;">
+                                <input type="radio" name="biometric"> Enabled
+                            </label>
+                        </div>
+                    </div>
+                    <div class="form-row-custom">
+                        <div class="form-label-custom">Devices (Separate By Comma)</div>
+                        <input type="text" class="time-input" style="flex: 1;" placeholder="">
+                    </div>
+                    <div style="overflow: hidden;">
+                        <button class="btn-save-custom">Save</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2: Attendance Setting -->
+            <div class="setting-card attendance-card">
+                <div class="setting-card-header">
+                    <h5>Attendance Setting</h5>
+                </div>
+                <div class="setting-card-body">
+                    <div class="role-header">
+                        <div class="role-name">Role: Admin</div>
+                        <button class="btn-update">Update</button>
+                    </div>
+
+                    <table class="attendance-table">
+                        <thead>
+                            <tr>
+                                <th>Attendance Type</th>
+                                <th>Entry From (hh:mm:ss)</th>
+                                <th>Entry Upto (hh:mm:ss)</th>
+                                <th>Total Hour</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Present (P)</td>
+                                <td>
+                                    <input type="text" class="time-input" value="10:00:00">
+                                </td>
+                                <td>
+                                    <input type="text" class="time-input" value="10:15:00">
+                                </td>
+                                <td>
+                                    <input type="text" class="time-input" value="08:30:30">
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Late (L)</td>
+                                <td>
+                                    <input type="text" class="time-input" value="10:15:00">
+                                </td>
+                                <td>
+                                    <input type="text" class="time-input" value="10:30:00">
+                                </td>
+                                <td>
+                                    <input type="text" class="time-input" value="08:00:30">
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Half Day (F)</td>
+                                <td>
+                                    <input type="text" class="time-input" value="13:30:30">
+                                </td>
+                                <td>
+                                    <input type="text" class="time-input" value="13:45:00">
+                                </td>
+                                <td>
+                                    <input type="text" class="time-input" value="05:30:30">
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Half Day Second Shift (SH)</td>
+                                <td>
+                                    <input type="text" class="time-input" value="14:00:30">
+                                </td>
+                                <td>
+                                    <input type="text" class="time-input" value="14:15:00">
+                                </td>
+                                <td>
+                                    <input type="text" class="time-input" value="04:30:30">
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

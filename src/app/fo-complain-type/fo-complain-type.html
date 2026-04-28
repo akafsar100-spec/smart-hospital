@@ -1,0 +1,93 @@
+<div class="settings-container">
+    <!-- Left Column: Settings Sidebar -->
+    <app-fo-sidebar></app-fo-sidebar>
+
+    <!-- Right Column: Settings Content -->
+    <div class="settings-content">
+        <div class="setting-card">
+            <div class="setting-card-header d-flex justify-content-between align-items-center">
+                <h5>Complaint Type List</h5>
+                <button class="btn btn-primary btn-sm btn-add"><i class="fas fa-plus"></i> Add Complaint Type</button>
+            </div>
+            
+            <div class="setting-card-body">
+                <div class="table-controls mb-3 d-flex justify-content-between align-items-center">
+                    <div class="search-container">
+                        <input type="text" class="form-control" placeholder="Search...">
+                    </div>
+                    <div class="action-icons">
+                        <i class="far fa-copy" title="Copy"></i>
+                        <i class="fas fa-file-excel" title="Excel"></i>
+                        <i class="fas fa-file-csv" title="CSV"></i>
+                        <i class="fas fa-file-pdf" title="PDF"></i>
+                        <i class="fas fa-print" title="Print"></i>
+                        <i class="fas fa-columns" title="Columns"></i>
+                    </div>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="table custom-table">
+                        <thead>
+                            <tr>
+                                <th>Complain Type</th>
+                                <th>Description</th>
+                                <th class="text-right min-width-action">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Food quality</td>
+                                <td>A reference to a set of rules that were followed when the resource was constructed, and which must be understood when processing the content. Often, this is a reference to an implementation guide that defines the special rules along with other profiles etc.</td>
+                                <td class="text-right action-btns">
+                                    <button class="btn btn-default btn-xs"><i class="fas fa-pencil-alt"></i></button>
+                                    <button class="btn btn-default btn-xs"><i class="fas fa-trash-alt"></i></button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Hospital services</td>
+                                <td></td>
+                                <td class="text-right action-btns">
+                                    <button class="btn btn-default btn-xs"><i class="fas fa-pencil-alt"></i></button>
+                                    <button class="btn btn-default btn-xs"><i class="fas fa-trash-alt"></i></button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Long Wait Times</td>
+                                <td>Long Wait Times</td>
+                                <td class="text-right action-btns">
+                                    <button class="btn btn-default btn-xs"><i class="fas fa-pencil-alt"></i></button>
+                                    <button class="btn btn-default btn-xs"><i class="fas fa-trash-alt"></i></button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Billing Discrepancies</td>
+                                <td></td>
+                                <td class="text-right action-btns">
+                                    <button class="btn btn-default btn-xs"><i class="fas fa-pencil-alt"></i></button>
+                                    <button class="btn btn-default btn-xs"><i class="fas fa-trash-alt"></i></button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Poor communication.</td>
+                                <td></td>
+                                <td class="text-right action-btns">
+                                    <button class="btn btn-default btn-xs"><i class="fas fa-pencil-alt"></i></button>
+                                    <button class="btn btn-default btn-xs"><i class="fas fa-trash-alt"></i></button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <div class="table-footer d-flex justify-content-between align-items-center mt-3">
+                    <span class="records-text">Records: 1 to 5 of 5</span>
+                    <div class="pagination-container">
+                        <button class="btn-pagination disabled">&lt;</button>
+                        <button class="btn-pagination active">1</button>
+                        <button class="btn-pagination disabled">&gt;</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,182 @@
+/* Main Body */
+.settings-container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    position: relative;
+    align-items: flex-start;
+}
+
+.settings-content {
+    flex: 1;
+}
+
+/* Card */
+.card {
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, .12);
+    border: none;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+
+.card-header {
+    padding: 10px 20px;
+    background: #fff;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.card-title {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 400;
+    color: #444;
+}
+
+.card-body {
+    padding: 15px;
+}
+
+/* Header Buttons */
+.header-btns .btn {
+    border-radius: 0;
+    padding: 2px 10px;
+    font-size: 12px;
+}
+
+.btn-outline-primary {
+    color: #3598dc;
+    border-color: #3598dc;
+}
+
+.btn-outline-primary.active {
+    background-color: #3598dc;
+    color: #fff;
+}
+
+/* Table Header */
+.table-header {
+    margin-bottom: 15px;
+}
+
+.search-box .form-control {
+    width: 200px;
+    height: 30px;
+    padding: 5px 10px;
+    font-size: 13px;
+    border: 1px solid #ddd;
+    border-radius: 0;
+}
+
+.export-icons {
+    color: #777;
+    font-size: 14px;
+    margin-left: 10px;
+}
+
+.export-icons i {
+    cursor: pointer;
+    margin-left: 8px;
+    padding: 4px;
+}
+
+.export-icons i:hover {
+    color: #3598dc;
+}
+
+/* Table Styling */
+.table {
+    width: 100%;
+    margin-bottom: 1rem;
+    color: #333;
+    border-collapse: collapse;
+}
+
+.table thead th {
+    vertical-align: bottom;
+    border-bottom: 1px solid #eee;
+    padding: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #444;
+    text-align: left;
+}
+
+.table tbody td {
+    padding: 10px;
+    vertical-align: middle;
+    border-bottom: 1px solid #f5f5f5;
+    font-size: 13px;
+}
+
+/* Green Toggle Switch */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 32px;
+    height: 18px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: .4s;
+    border-radius: 34px;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 12px;
+    width: 12px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: .4s;
+    border-radius: 50%;
+}
+
+input:checked + .slider {
+    background-color: #4caf50; /* Green color from screenshot */
+}
+
+input:checked + .slider:before {
+    transform: translateX(14px);
+}
+
+/* Table Footer */
+.table-footer {
+    padding-top: 15px;
+    font-size: 12px;
+    color: #777;
+}
+
+.pagination .page-link {
+    padding: 2px 8px;
+    font-size: 12px;
+    color: #3598dc;
+    border: 1px solid #ddd;
+}
+
+.pagination .page-item.active .page-link {
+    background-color: #3598dc;
+    border-color: #3598dc;
+    color: #fff;
+}
+
+/* Utilities */
+.d-flex { display: flex; }
+.justify-content-between { justify-content: space-between; }
+.align-items-center { align-items: center; }
+.mr-2 { margin-right: 8px; }

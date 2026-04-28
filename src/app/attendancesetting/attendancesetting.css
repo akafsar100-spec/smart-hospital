@@ -1,0 +1,157 @@
+.settings-container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    position: relative;
+    align-items: flex-start;
+}
+
+.settings-list {
+    width: 250px;
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 4px;
+}
+
+.settings-list-item {
+    padding: 12px 15px;
+    border-bottom: 1px solid #eee;
+    color: #666;
+    text-decoration: none;
+    display: block;
+    font-size: 14px;
+}
+
+.settings-list-item:last-child {
+    border-bottom: none;
+}
+
+.settings-list-item.active {
+    color: #3598dc;
+    font-weight: 500;
+    border-left: 3px solid #3598dc;
+}
+
+.settings-content {
+    flex: 1;
+}
+
+.setting-card {
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.setting-card-header {
+    padding: 15px;
+    border-bottom: 1px solid #f4f4f4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.setting-card-header h5 {
+    margin: 0;
+    font-size: 16px;
+    color: #333;
+    font-weight: 400;
+}
+
+.setting-card-body {
+    padding: 20px;
+}
+
+.form-row-custom {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.form-label-custom {
+    width: 200px;
+    font-size: 14px;
+    color: #333;
+}
+
+.input-with-icon {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-with-icon input {
+    padding-right: 30px;
+}
+
+.input-with-icon i {
+    position: absolute;
+    right: 10px;
+    color: #999;
+}
+
+.attendance-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.attendance-table th {
+    text-align: left;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    font-size: 13px;
+    color: #666;
+    font-weight: 500;
+}
+
+.attendance-table td {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.role-header {
+    background: #f9f9f9;
+    padding: 10px 15px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.role-name {
+    font-weight: 700;
+    font-size: 14px;
+    color: #333;
+}
+
+.btn-update {
+    background-color: #3598dc;
+    color: #fff;
+    border: none;
+    padding: 5px 15px;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.btn-save-custom {
+    background-color: #3598dc;
+    color: #fff;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 3px;
+    cursor: pointer;
+    float: right;
+    margin-top: 10px;
+}
+
+.time-input {
+    border: 1px solid #ccc;
+    padding: 5px 10px;
+    border-radius: 3px;
+    width: 150px;
+    font-size: 13px;
+}

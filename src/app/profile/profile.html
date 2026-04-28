@@ -1,0 +1,142 @@
+<div class="profile-container">
+    <!-- Profile Header Card -->
+    <div class="profile-header-card">
+        <div class="profile-main-info">
+            <div class="profile-image-container">
+                <img [src]="profileImageUrl" alt="Super Admin" class="profile-avatar">
+                <div class="profile-actions">
+                    <input type="file" #fileInput style="display: none;" (change)="onFileSelected($event)" accept="image/*">
+                    <button class="btn-icon" (click)="fileInput.click()"><i class="fas fa-camera"></i></button>
+                    <button class="btn-icon" (click)="navigateToEdit()"><i class="fas fa-pencil-alt"></i></button>
+                </div>
+            </div>
+            <div class="user-details">
+                <h2>Super Admin</h2>
+                <div class="quick-stats">
+                    <div class="stat-item">
+                        <span class="stat-label">Staff ID</span>
+                        <span class="stat-value">9001</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Role</span>
+                        <span class="stat-value">Super Admin</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Designation</span>
+                        <span class="stat-value">-</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="profile-codes">
+            <div class="code-item">
+                <span class="code-label">Barcode</span>
+                <img src="https://barcodeapi.org/api/9001" alt="Barcode" class="barcode-img">
+                <span class="code-value">9001</span>
+            </div>
+            <div class="code-item">
+                <span class="code-label">QR Code</span>
+                <img src="https://api.qrserver.com/v1/create-qr-code/?size=50x50&data=9001" alt="QR Code" class="qr-img">
+            </div>
+            <button class="menu-btn"><i class="fas fa-bars"></i></button>
+        </div>
+    </div>
+
+    <!-- Secondary Info Grid -->
+    <div class="info-grid">
+        <div class="info-item">
+            <span class="info-label">Department</span>
+            <span class="info-value">-</span>
+        </div>
+        <div class="info-item">
+            <span class="info-label">Specialist</span>
+            <span class="info-value">-</span>
+        </div>
+        <div class="info-item">
+            <span class="info-label">EPF No</span>
+            <span class="info-value">6786868678</span>
+        </div>
+        <div class="info-item">
+            <span class="info-label">Basic Salary</span>
+            <span class="info-value">-</span>
+        </div>
+        <div class="info-item">
+            <span class="info-label">Contract Type</span>
+            <span class="info-value">Permanent</span>
+        </div>
+        <div class="info-item">
+            <span class="info-label">Work Shift</span>
+            <span class="info-value">Full Time</span>
+        </div>
+        <div class="info-item">
+            <span class="info-label">Work Location</span>
+            <span class="info-value">-</span>
+        </div>
+        <div class="info-item">
+            <span class="info-label">Date Of Joining</span>
+            <span class="info-value">-</span>
+        </div>
+    </div>
+
+    <!-- Tabs Navigation -->
+    <div class="profile-tabs">
+        <button class="tab-btn" [class.active]="activeTab === 'profile'" (click)="setActiveTab('profile')">Profile</button>
+        <button class="tab-btn" [class.active]="activeTab === 'payroll'" (click)="setActiveTab('payroll')">Payroll</button>
+        <button class="tab-btn" [class.active]="activeTab === 'leaves'" (click)="setActiveTab('leaves')">Leaves</button>
+        <button class="tab-btn" [class.active]="activeTab === 'attendance'" (click)="setActiveTab('attendance')">Staff Attendance</button>
+        <button class="tab-btn" [class.active]="activeTab === 'documents'" (click)="setActiveTab('documents')">Documents</button>
+        <button class="tab-btn" [class.active]="activeTab === 'timeline'" (click)="setActiveTab('timeline')">Timeline</button>
+    </div>
+
+    <!-- Tab Content -->
+    <div class="tab-content">
+        <div *ngIf="activeTab === 'profile'" class="profile-details-section">
+            <table class="details-table">
+                <tr><td>Phone</td><td>9686576776</td></tr>
+                <tr><td>Emergency Contact Number</td><td>9686576776</td></tr>
+                <tr><td>Email</td><td>superadmin@gmail.com</td></tr>
+                <tr><td>Gender</td><td>Male</td></tr>
+                <tr><td>Blood Group</td><td>-</td></tr>
+                <tr><td>Date Of Birth</td><td>08/15/1983</td></tr>
+                <tr><td>Marital Status</td><td>-</td></tr>
+                <tr><td>Father Name</td><td>-</td></tr>
+                <tr><td>Mother Name</td><td>-</td></tr>
+                <tr><td>Qualification</td><td>MS</td></tr>
+                <tr><td>Work Experience</td><td>10</td></tr>
+                <tr><td>Specialization</td><td>-</td></tr>
+                <tr><td>Note</td><td>-</td></tr>
+                <tr><td>Pan Number</td><td>FGFG56767</td></tr>
+                <tr><td>National Identification Number</td><td>787686866</td></tr>
+                <tr><td>Local Identification Number</td><td>0761-64613</td></tr>
+                <tr><td>Reference Contact</td><td>-</td></tr>
+            </table>
+
+            <div class="section-title">Address</div>
+            <table class="details-table">
+                <tr><td>Current Address</td><td>86 Magic Mention, CA</td></tr>
+                <tr><td>Permanent Address</td><td>86 Magic Mention, CA</td></tr>
+            </table>
+
+            <div class="section-title">Bank Account Details</div>
+            <table class="details-table">
+                <tr><td>Account Title</td><td>Super Admin</td></tr>
+                <tr><td>Bank Name</td><td>IDBI</td></tr>
+                <tr><td>Bank Branch Name</td><td>CA</td></tr>
+                <tr><td>Bank Account Number</td><td>5665767</td></tr>
+                <tr><td>IFSC Code</td><td>65657567</td></tr>
+            </table>
+
+            <div class="section-title">Social Media Link</div>
+            <table class="details-table">
+                <tr><td>Facebook URL</td><td>-</td></tr>
+                <tr><td>Twitter URL</td><td>-</td></tr>
+                <tr><td>Linkedin URL</td><td>-</td></tr>
+                <tr><td>Instagram URL</td><td>-</td></tr>
+            </table>
+        </div>
+        
+        <div *ngIf="activeTab !== 'profile'" class="placeholder-tab">
+            <p>Content for {{activeTab}} tab will appear here.</p>
+        </div>
+    </div>
+</div>

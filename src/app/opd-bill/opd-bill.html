@@ -1,0 +1,50 @@
+<div class="settings-container">
+    <!-- Phf Sidebar -->
+    <app-phf-sidebar></app-phf-sidebar>
+    
+    <!-- Main Content Area -->
+    <div class="settings-content">
+        <div class="setting-card">
+            <div class="setting-card-header">
+                <h5>OPD Bill Header Footer</h5>
+            </div>
+
+            <div class="setting-card-body">
+                <div class="form-group">
+                    <label>Header Image(2230px X 300px)</label>
+                    <div class="drop-zone" (click)="fileInput.click()">
+                        <input type="file" #fileInput style="display: none;">
+                        <i class="fas fa-cloud-upload-alt"></i> Drop a file here or click
+                    </div>
+                    <div class="file-path">
+                        <i class="fas fa-file-image"></i> uploads/printing/2.jpg
+                    </div>
+                </div>
+
+                <div class="form-group mt-3">
+                    <label>Footer Content</label>
+                    <div class="editor-container">
+                        <div class="editor-toolbar">
+                            <span class="toolbar-item">A Normal text <i class="fas fa-caret-down"></i></span>
+                            <span class="toolbar-item font-weight-bold">Bold</span>
+                            <span class="toolbar-item font-italic">Italic</span>
+                            <span class="toolbar-item text-decoration-underline">Underline</span>
+                            <span class="toolbar-item font-small">Small</span>
+                            <span class="toolbar-item"><i class="fas fa-quote-left"></i></span>
+                            <span class="toolbar-item"><i class="fas fa-list-ul"></i></span>
+                            <span class="toolbar-item"><i class="fas fa-list-ol"></i></span>
+                            <span class="toolbar-item"><i class="fas fa-outdent"></i></span>
+                            <span class="toolbar-item"><i class="fas fa-indent"></i></span>
+                            <span class="toolbar-item"><i class="fas fa-undo"></i></span>
+                        </div>
+                        <textarea class="editor-textarea">This invoice is printed electronically, so no signature is required</textarea>
+                    </div>
+                </div>
+
+                <div class="form-actions text-right mt-3">
+                    <button class="btn-save"><i class="fas fa-check-circle"></i> Save</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,45 @@
+<div class="login-container">
+  <div class="login-card">
+    <div class="logo-section">
+      <div class="hospital-badge">
+        <div class="plus-box">
+          <span class="plus-vertical"></span>
+          <span class="plus-horizontal"></span>
+        </div>
+        <span class="badge-text">SMART HOSPITAL</span>
+      </div>
+    </div>
+
+    <h2 class="login-title">User Login</h2>
+    
+    <div class="divider">
+      <span class="divider-line"></span>
+      <span class="divider-plus">+</span>
+      <span class="divider-line"></span>
+    </div>
+
+    <form class="login-form">
+      <div class="input-wrapper">
+        <i class="fas fa-user input-icon"></i>
+        <input type="text" placeholder="Username" class="login-input">
+      </div>
+
+      <div class="input-wrapper">
+        <i class="fas fa-lock input-icon"></i>
+        <input type="password" placeholder="Password" class="login-input">
+        <i class="fas fa-eye password-toggle"></i>
+      </div>
+
+      <button type="submit" class="btn-signin">Sign In</button>
+    </form>
+
+    <div class="footer-links">
+      <a [routerLink]="['/forgot-password']" class="footer-link"><i class="fas fa-key"></i> Forgot Password?</a>
+      <a [routerLink]="['/login']" class="footer-link"><i class="fas fa-user-shield"></i> Admin Login</a>
+    </div>
+
+    <div class="front-site-link">
+      <a href="#"><i class="fas fa-globe"></i> Front Site</a>
+    </div>
+  </div>
+</div>

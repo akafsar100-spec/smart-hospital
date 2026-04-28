@@ -1,0 +1,401 @@
+
+.logo-text-short {
+    display: none;
+    padding: 20px;
+}
+
+.settings-container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    position: relative;
+    align-items: flex-start;
+}
+
+.settings-list {
+    width: 250px;
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 4px;
+}
+
+.settings-list-item {
+    padding: 12px 15px;
+    border-bottom: 1px solid #eee;
+    color: #666;
+    text-decoration: none;
+    display: block;
+    font-size: 14px;
+}
+
+.settings-list-item:last-child {
+    border-bottom: none;
+}
+
+.settings-list-item.active {
+    color: #3598dc;
+    font-weight: 500;
+    border-left: 3px solid #3598dc;
+}
+
+.settings-content {
+    flex: 1;
+}
+
+.setting-card {
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.setting-card-header {
+    padding: 15px;
+    border-bottom: 1px solid #f4f4f4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.setting-card-header h5 {
+    margin: 0;
+    font-size: 16px;
+    color: #333;
+    font-weight: 400;
+}
+
+.setting-card-body {
+    padding: 20px;
+}
+
+.form-row-custom {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.form-label-custom {
+    width: 200px;
+    font-size: 14px;
+    color: #333;
+}
+
+.input-with-icon {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-with-icon input {
+    padding-right: 30px;
+}
+
+.input-with-icon i {
+    position: absolute;
+    right: 10px;
+    color: #999;
+}
+
+.attendance-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.attendance-table th {
+    text-align: left;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    font-size: 13px;
+    color: #666;
+    font-weight: 500;
+}
+
+.attendance-table td {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.role-header {
+    background: #f9f9f9;
+    padding: 10px 15px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.role-name {
+    font-weight: 700;
+    font-size: 14px;
+    color: #333;
+}
+
+.btn-update {
+    background-color: #3598dc;
+    color: #fff;
+    border: none;
+    padding: 5px 15px;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.btn-save-custom {
+    background-color: #3598dc;
+    color: #fff;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 3px;
+    cursor: pointer;
+    float: right;
+    margin-top: 10px;
+}
+
+.time-input {
+    border: 1px solid #ccc;
+    padding: 5px 10px;
+    border-radius: 3px;
+    width: 150px;
+    font-size: 13px;
+}
+
+
+/* Main Body */
+.main-body {
+    padding: 0 20px 20px 20px;
+}
+
+.row {
+    display: flex;
+    margin-right: -15px;
+    margin-left: -15px;
+}
+
+.col-md-3,
+.col-md-9,
+.col-md-6,
+.col-md-12 {
+    position: relative;
+    width: 100%;
+    padding-right: 15px;
+    padding-left: 15px;
+}
+
+.col-md-3 {
+    flex: 0 0 25%;
+    max-width: 25%;
+}
+
+.col-md-9 {
+    flex: 0 0 75%;
+    max-width: 75%;
+}
+
+.col-md-6 {
+    flex: 0 0 50%;
+    max-width: 50%;
+}
+
+.col-md-12 {
+    flex: 0 0 100%;
+    max-width: 100%;
+}
+
+/* Card */
+.card {
+    background: #fff;
+}
+
+.card-header {
+    padding: 12px 20px;
+    background: #fff;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.card-title {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 400;
+    color: #444;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+/* Form Groups */
+.form-row {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+}
+
+/* Form Group */
+.form-group {
+    margin-bottom: 15px;
+    display: block;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 500;
+    color: #333;
+    margin-bottom: 8px;
+    display: block;
+    width: 100%;
+    text-align: left;
+}
+
+.form-control {
+    width: 100%;
+    height: 34px;
+    padding: 6px 12px;
+    font-size: 13px;
+    color: #555;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 2px;
+    box-shadow: inset 0 1px 1px rgba(0, 0, 0, .075);
+    transition: border-color ease-in-out .15s, box-shadow ease-in-out .15s;
+    box-sizing: border-box;
+}
+
+.form-control:focus {
+    border-color: #66afe9;
+    outline: 0;
+    box-shadow: inset 0 1px 1px rgba(0, 0, 0, .075), 0 0 8px rgba(102, 175, 233, .6);
+}
+
+.text-danger {
+    color: #a94442;
+}
+
+/* Sections */
+.section-title {
+    font-size: 16px;
+    color: #666;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    margin: 30px 0 20px;
+    font-weight: 400;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 6px 12px;
+    margin-bottom: 0;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.42857143;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: middle;
+    cursor: pointer;
+    border: 1px solid transparent;
+    border-radius: 3px;
+}
+
+.btn-info {
+    color: #fff;
+    background-color: #269abc;
+    /* Darker cyan to match screenshot better, but classic bootstrap is different */
+    background-color: #0084B4;
+    /* Twitter-like blue, often used */
+    background-color: #3598dc;
+    font-size: 13px;
+}
+
+.btn-primary.btn-save {
+    background-color: #3598dc;
+    border-color: #3598dc;
+    color: #fff;
+    padding: 8px 15px;
+    font-size: 14px;
+}
+
+.edit-btn {
+    margin-left: 10px;
+}
+
+/* Image Upload Container */
+.image-upload-container {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Radios */
+.form-check-inline {
+    display: inline-block;
+    margin-right: 15px;
+}
+
+.form-check-input {
+    margin-right: 5px;
+}
+
+.d-block {
+    display: block;
+}
+
+/* Theme Selector */
+.theme-selector {
+    display: flex;
+    gap: 15px;
+}
+
+.theme-option {
+    text-align: center;
+    cursor: pointer;
+}
+
+.theme-option img,
+.theme-preview {
+    border: 3px solid transparent;
+    border-radius: 3px;
+    width: 100px;
+    height: 60px;
+    object-fit: cover;
+}
+
+.theme-option.active img {
+    border-color: #3598dc;
+}
+
+.theme-option .theme-name {
+    margin-top: 5px;
+    background: #888;
+    color: #fff;
+    padding: 2px 10px;
+    font-size: 12px;
+}
+
+.theme-option.active .theme-name {
+    background: #3598dc;
+}
+
+/* Hide back button on desktop (shown on mobile only) */
+.btn-back {
+    display: none;
+}
+
+/* Utilities */
+.text-right {
+    text-align: right;
+}
+
+/* Desktop save button positioning */
+.form-group.text-right {
+    padding-right: 20px;
+}
+
+.list-group-item.active {
+    border-left-color: #3598dc;
+    color: #3598dc !important;
+}
+

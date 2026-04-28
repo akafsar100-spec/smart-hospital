@@ -1,0 +1,249 @@
+<div class="settings-container">
+    <!-- Left Column: Settings Sidebar -->
+<app-settings-container></app-settings-container>
+
+    <!-- Right Column: Settings Content -->
+    <div class="settings-content">
+        <div class="setting-card">
+            <div class="setting-card-header">
+                <h5>General Setting</h5>
+            </div>
+            <div class="setting-card-body">
+                <form>
+                    <!-- Row 1 -->
+                    <div class="form-row">
+                        <div class="form-group col-md-6">
+                            <label>Hospital Name <span class="text-danger">*</span></label>
+                            <input type="text" class="form-control" value="Smart Hospital & Research Center">
+                        </div>
+                        <div class="form-group col-md-6">
+                            <label>Hospital Code</label>
+                            <input type="text" class="form-control" value="ACT-487438">
+                        </div>
+                    </div>
+
+                    <!-- Row 2 -->
+                    <div class="form-row">
+                        <div class="form-group col-md-12">
+                            <label>Address <span class="text-danger">*</span></label>
+                            <input type="text" class="form-control" value="25 Kings Street, CA">
+                        </div>
+                    </div>
+
+                    <!-- Row 3 -->
+                    <div class="form-row">
+                        <div class="form-group col-md-6">
+                            <label>Phone <span class="text-danger">*</span></label>
+                            <input type="text" class="form-control" value="9999955555">
+                        </div>
+                        <div class="form-group col-md-6">
+                            <label>Email <span class="text-danger">*</span></label>
+                            <input type="text" class="form-control" value="smarthospitalrc@gmail.com">
+                        </div>
+                    </div>
+
+                    <!-- Row 4: Images -->
+                    <div class="form-row">
+                        <div class="form-group col-md-6">
+                            <label>Hospital Logo <span class="text-danger">*</span></label>
+                            <div class="image-upload-container">
+                                <img src="https://demo.smart-hospital.in/uploads/hospital_content/logo/1.png"
+                                    height="20">
+                                <button class="btn btn-sm btn-info edit-btn"><i class="fas fa-pencil-alt"></i> Edit
+                                    Logo</button>
+                            </div>
+                        </div>
+                        <div class="form-group col-md-6">
+                            <label>Hospital Small Logo <span class="text-danger">*</span></label>
+                            <div class="image-upload-container">
+                                <img src="https://demo.smart-hospital.in/uploads/hospital_content/logo/small_logo.png"
+                                    height="20">
+                                <button class="btn btn-sm btn-info edit-btn"><i class="fas fa-pencil-alt"></i> Edit
+                                    Small Logo</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h5 class="section-title">Language</h5>
+                    <div class="form-row">
+                        <div class="form-group col-md-12">
+                            <label>Language <span class="text-danger">*</span></label>
+                            <select class="form-control">
+                                <option>English</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <h5 class="section-title">Date Time</h5>
+                    <div class="form-row">
+                        <div class="form-group col-md-6">
+                            <label>Date Format <span class="text-danger">*</span></label>
+                            <select class="form-control">
+                                <option>mm/dd/yyyy</option>
+                            </select>
+                        </div>
+                        <div class="form-group col-md-6">
+                            <label>Time Zone <span class="text-danger">*</span></label>
+                            <select class="form-control">
+                                <option>(GMT+05:30) Asia, Kolkata</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <h5 class="section-title">Currency</h5>
+                    <div class="form-row">
+                        <div class="form-group col-md-6">
+                            <label>Currency <span class="text-danger">*</span></label>
+                            <select class="form-control">
+                                <option>INR</option>
+                            </select>
+                        </div>
+                        <div class="form-group col-md-6">
+                            <label>Currency Symbol <span class="text-danger">*</span></label>
+                            <input type="text" class="form-control" value="₹">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group col-md-6">
+                            <label>Credit Limit <span class="text-danger">*</span></label>
+                            <input type="text" class="form-control" value="20000">
+                        </div>
+                        <div class="form-group col-md-6">
+                            <label>Time Format <span class="text-danger">*</span></label>
+                            <select class="form-control">
+                                <option>12 Hour</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <h5 class="section-title" style="color: #28a745;">Mobile App (Android App Purchase
+                        Code already registered)</h5>
+                    <div class="form-row">
+                        <div class="form-group col-md-12">
+                            <label>Mobile App Api URL</label>
+                            <input type="text" class="form-control" value="https://demo.smart-hospital.in/api/">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group col-md-6">
+                            <label>Mobile App Primary Color Code</label>
+                            <input type="text" class="form-control" value="#424242">
+                        </div>
+                        <div class="form-group col-md-6">
+                            <label>Mobile App Secondary Color Code</label>
+                            <input type="text" class="form-control" value="#eeeeee">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group col-md-12">
+                            <label>Mobile App Logo</label>
+                            <div class="image-upload-container">
+                                <img src="https://demo.smart-hospital.in/uploads/hospital_content/logo/1.png"
+                                    height="20">
+                                <button class="btn btn-sm btn-info edit-btn"><i class="fas fa-pencil-alt"></i> Edit App
+                                    Logo</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h5 class="section-title">Miscellaneous</h5>
+                    <div class="form-row">
+                        <div class="form-group col-md-6">
+                            <label class="d-block">Doctor Restriction Mode</label>
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="radio" name="doctorMode" value="disabled" checked>
+                                <label class="form-check-label">Disabled</label>
+                            </div>
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="radio" name="doctorMode" value="enabled">
+                                <label class="form-check-label">Enabled</label>
+                            </div>
+                        </div>
+                        <div class="form-group col-md-6">
+                            <label class="d-block">Superadmin Visibility</label>
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="radio" name="saVisibility" value="disabled">
+                                <label class="form-check-label">Disabled</label>
+                            </div>
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="radio" name="saVisibility" value="enabled"
+                                    checked>
+                                <label class="form-check-label">Enabled</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group col-md-6">
+                            <label class="d-block">Patient Panel</label>
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="radio" name="patientPanel" value="disabled">
+                                <label class="form-check-label">Disabled</label>
+                            </div>
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="radio" name="patientPanel" value="enabled"
+                                    checked>
+                                <label class="form-check-label">Enabled</label>
+                            </div>
+                        </div>
+                        <div class="form-group col-md-6">
+                            <label class="d-block">Scan Type</label>
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="radio" name="scanType" value="barcode" checked>
+                                <label class="form-check-label">Barcode</label>
+                            </div>
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="radio" name="scanType" value="qrcode">
+                                <label class="form-check-label">QR Code</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h5 class="section-title">File Upload Path</h5>
+                    <div class="form-row">
+                        <div class="form-group col-md-6">
+                            <label>Base Url <span class="text-danger">*</span></label>
+                            <input type="text" class="form-control" value="https://demo.smart-hospital.in/">
+                        </div>
+                        <div class="form-group col-md-6">
+                            <label>File Upload Path <span class="text-danger">*</span></label>
+                            <input type="text" class="form-control" value="/var/www/demo.smart-hospital.in/uploads/">
+                        </div>
+                    </div>
+
+                    <h5 class="section-title">Current Theme</h5>
+                    <div class="theme-selector">
+                        <div class="theme-option active">
+                            <div class="theme-preview"
+                                style="background: linear-gradient(135deg, #3e8193 0%, #3598dc 100%);">
+                            </div>
+                            <div class="theme-name">default</div>
+                        </div>
+                        <div class="theme-option">
+                            <div class="theme-preview"
+                                style="background: linear-gradient(135deg, #c0392b 0%, #e74c3c 100%);">
+                            </div>
+                            <div class="theme-name">red</div>
+                        </div>
+                        <div class="theme-option">
+                            <div class="theme-preview"
+                                style="background: linear-gradient(135deg, #2980b9 0%, #3498db 100%);">
+                            </div>
+                            <div class="theme-name">blue</div>
+                        </div>
+                        <div class="theme-option">
+                            <div class="theme-preview"
+                                style="background: linear-gradient(135deg, #7f8c8d 0%, #95a5a6 100%);">
+                            </div>
+                            <div class="theme-name">gray</div>
+                        </div>
+                    </div>
+                    <div class="form-group text-right">
+                        <button type="submit" class="btn btn-primary btn-save"><i class="fas fa-check-circle"></i>
+                            Save</button>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

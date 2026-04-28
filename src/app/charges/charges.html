@@ -1,0 +1,239 @@
+<div class="settings-container">
+    <!-- Left Column: Module Sidebar -->
+    <app-module-sidebar></app-module-sidebar>
+
+    <!-- Main Content Area -->
+    <div class="settings-content">
+        <div class="setting-card">
+            <div class="setting-card-header">
+                <h5>Charges Details List</h5>
+                <div class="header-actions">
+                    <button class="btn btn-primary add-btn">
+                        <i class="fas fa-plus"></i> Add Charges
+                    </button>
+                </div>
+            </div>
+
+            <div class="setting-card-body">
+                <!-- Table Controls (Search, Row Limit, Export) -->
+                <div class="table-controls">
+                    <div class="search-section">
+                        <input type="text" class="search-input" placeholder="Search...">
+                    </div>
+                    <div class="actions-section">
+                        <div class="row-limit">
+                            <span>100</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="export-options">
+                            <i class="fas fa-copy" title="Copy"></i>
+                            <i class="fas fa-file-excel" title="Excel"></i>
+                            <i class="fas fa-file-csv" title="CSV"></i>
+                            <i class="fas fa-file-pdf" title="PDF"></i>
+                            <i class="fas fa-print" title="Print"></i>
+                            <i class="fas fa-columns" title="Columns"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Responsive Table -->
+                <div class="table-responsive">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Name <i class="fas fa-caret-down"></i></th>
+                                <th>Charge Category <i class="fas fa-caret-down"></i></th>
+                                <th>Charge Type <i class="fas fa-caret-down"></i></th>
+                                <th>Unit <i class="fas fa-caret-down"></i></th>
+                                <th>Tax(%) <i class="fas fa-caret-down"></i></th>
+                                <th class="text-right">Standard Charge ($) <i class="fas fa-caret-down"></i></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Private Charge</td>
+                                <td>ERS/Patient Transport Service</td>
+                                <td>Ambulance</td>
+                                <td>per hour</td>
+                                <td>15.00</td>
+                                <td class="text-right">125.00</td>
+                            </tr>
+                            <tr>
+                                <td>Stay Charge</td>
+                                <td>Admission and Discharge.</td>
+                                <td>IPD</td>
+                                <td>Hour</td>
+                                <td>18.00</td>
+                                <td class="text-right">1010.00</td>
+                            </tr>
+                            <tr>
+                                <td>ICU</td>
+                                <td>Intensive Care Units</td>
+                                <td>IPD</td>
+                                <td>per day</td>
+                                <td>18.00</td>
+                                <td class="text-right">515.00</td>
+                            </tr>
+                            <tr>
+                                <td>Surgical Pathology</td>
+                                <td>Cytopathology</td>
+                                <td>Pathology</td>
+                                <td>(nm)</td>
+                                <td>18.00</td>
+                                <td class="text-right">156.00</td>
+                            </tr>
+                            <tr>
+                                <td>X-ray</td>
+                                <td>X-ray</td>
+                                <td>Investigations</td>
+                                <td>PET/CT scan</td>
+                                <td>10.00</td>
+                                <td class="text-right">144.00</td>
+                            </tr>
+                            <tr>
+                                <td>Eye Check-up</td>
+                                <td>Eye check</td>
+                                <td>Procedures</td>
+                                <td>10-21 mm Hg</td>
+                                <td>10.00</td>
+                                <td class="text-right">159.00</td>
+                            </tr>
+                            <tr>
+                                <td>Private</td>
+                                <td>Private Ambulance</td>
+                                <td>Ambulance</td>
+                                <td>per km</td>
+                                <td>15.00</td>
+                                <td class="text-right">150.00</td>
+                            </tr>
+                            <tr>
+                                <td>Radiology Charges</td>
+                                <td>CAD-AI Research Laboratory.</td>
+                                <td>Radiology</td>
+                                <td>PET/CT scan</td>
+                                <td>20.00</td>
+                                <td class="text-right">165.00</td>
+                            </tr>
+                            <tr>
+                                <td>Pathology Charges</td>
+                                <td>Histopathology</td>
+                                <td>Pathology</td>
+                                <td>(nm)</td>
+                                <td>18.00</td>
+                                <td class="text-right">168.00</td>
+                            </tr>
+                            <tr>
+                                <td>Operation service</td>
+                                <td>Operation Services</td>
+                                <td>Operations</td>
+                                <td>per day</td>
+                                <td>10.00</td>
+                                <td class="text-right">132.00</td>
+                            </tr>
+                            <tr>
+                                <td>Others Charges</td>
+                                <td>Other Charges</td>
+                                <td>Others</td>
+                                <td>Hour</td>
+                                <td>10.00</td>
+                                <td class="text-right">135.00</td>
+                            </tr>
+                            <tr>
+                                <td>Maternity Patient per day</td>
+                                <td>Maternity patient admissions</td>
+                                <td>IPD</td>
+                                <td>per day</td>
+                                <td>18.00</td>
+                                <td class="text-right">157.00</td>
+                            </tr>
+                            <tr>
+                                <td>Cylinder Charges</td>
+                                <td>Oxygen cylinder</td>
+                                <td>Supplier</td>
+                                <td>per hour</td>
+                                <td>18.00</td>
+                                <td class="text-right">164.00</td>
+                            </tr>
+                            <tr>
+                                <td>Services Charges</td>
+                                <td>Operation Services</td>
+                                <td>Operations</td>
+                                <td>per day</td>
+                                <td>10.00</td>
+                                <td class="text-right">105.00</td>
+                            </tr>
+                            <tr>
+                                <td>Appointment Fees</td>
+                                <td>Appointment Charges</td>
+                                <td>Appointment</td>
+                                <td>Hour</td>
+                                <td>20.00</td>
+                                <td class="text-right">123.00</td>
+                            </tr>
+                            <tr>
+                                <td>Insurance Charge</td>
+                                <td>OPD Insurance</td>
+                                <td>OPD</td>
+                                <td>per day</td>
+                                <td>20.00</td>
+                                <td class="text-right">107.00</td>
+                            </tr>
+                            <tr>
+                                <td>Laundry</td>
+                                <td>Laundry</td>
+                                <td>IPD</td>
+                                <td>per day</td>
+                                <td>18.00</td>
+                                <td class="text-right">167.00</td>
+                            </tr>
+                            <tr>
+                                <td>IPD Charge</td>
+                                <td>Admission and Discharge.</td>
+                                <td>IPD</td>
+                                <td>per day</td>
+                                <td>18.00</td>
+                                <td class="text-right">128.00</td>
+                            </tr>
+                            <tr>
+                                <td>Consultation Fees</td>
+                                <td>OPD Consultation Fees</td>
+                                <td>OPD</td>
+                                <td>per day</td>
+                                <td>20.00</td>
+                                <td class="text-right">154.00</td>
+                            </tr>
+                            <tr>
+                                <td>OPD Service</td>
+                                <td>OPD Service</td>
+                                <td>OPD</td>
+                                <td>per day</td>
+                                <td>20.00</td>
+                                <td class="text-right">122.00</td>
+                            </tr>
+                            <tr>
+                                <td>Blood Module</td>
+                                <td>Packed Blood Cells</td>
+                                <td>Blood Bank</td>
+                                <td>g/dl</td>
+                                <td>10.00</td>
+                                <td class="text-right">110.00</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Table Footer -->
+                <div class="table-footer">
+                    <div class="records-info">
+                        Records: 1 to 21 of 21
+                    </div>
+                    <div class="pagination">
+                        <i class="fas fa-chevron-left"></i>
+                        <span class="active-page">1</span>
+                        <i class="fas fa-chevron-right"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

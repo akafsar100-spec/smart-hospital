@@ -1,0 +1,25 @@
+.settings-list {
+    width: 250px;
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 4px;
+}
+
+.settings-list-item {
+    padding: 12px 15px;
+    border-bottom: 1px solid #eee;
+    color: #666;
+    text-decoration: none;
+    display: block;
+    font-size: 14px;
+}
+
+.settings-list-item:last-child {
+    border-bottom: none;
+}
+
+.menu-active{
+    color: #3598dc;
+    font-weight: 500;
+    border-left: 3px solid #3598dc;
+}

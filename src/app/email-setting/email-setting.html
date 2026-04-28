@@ -1,0 +1,73 @@
+<div class="settings-container">
+    <!-- Left Column: Settings Sidebar -->
+    <app-settings-container></app-settings-container>
+
+    <!-- Right Column: Settings Content -->
+    <div class="settings-content">
+        <div class="setting-card">
+            <div class="setting-card-header">
+                <h5>Email Setting</h5>
+            </div>
+            <div class="setting-card-body">
+                <form class="config-form">
+                    <div class="form-row">
+                        <div class="form-group col-md-12">
+                            <label for="emailEngine">Email Engine</label>
+                            <select id="emailEngine" name="emailEngine" class="form-control">
+                                <option value="smtp">SMTP</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group col-md-12">
+                            <label for="smtpUsername">SMTP Username <span class="text-danger">*</span></label>
+                            <input type="text" id="smtpUsername" name="smtpUsername" class="form-control" value="webfebtest@gmail.com">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group col-md-12">
+                            <label for="smtpPassword">SMTP Password <span class="text-danger">*</span></label>
+                            <input type="password" id="smtpPassword" name="smtpPassword" class="form-control" value="************">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group col-md-6">
+                            <label for="smtpServer">SMTP Server</label>
+                            <input type="text" id="smtpServer" name="smtpServer" class="form-control" value="smtp.gmail.com">
+                        </div>
+                        <div class="form-group col-md-6">
+                            <label for="smtpPort">SMTP Port</label>
+                            <input type="text" id="smtpPort" name="smtpPort" class="form-control" value="587">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group col-md-6">
+                            <label for="smtpSecurity">SMTP Security</label>
+                            <select id="smtpSecurity" name="smtpSecurity" class="form-control">
+                                <option value="tls">TLS</option>
+                                <option value="ssl">SSL</option>
+                            </select>
+                        </div>
+                        <div class="form-group col-md-6">
+                            <label for="smtpAuth">SMTP Auth</label>
+                            <select id="smtpAuth" name="smtpAuth" class="form-control">
+                                <option value="on">ON</option>
+                                <option value="off">OFF</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group text-right">
+                        <button type="submit" class="btn btn-primary btn-save">
+                            <i class="fas fa-check-circle"></i> Save
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

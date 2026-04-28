@@ -1,0 +1,127 @@
+<div class="settings-container">
+    <!-- Left Column: Module Sidebar -->
+    <app-module-sidebar></app-module-sidebar>
+
+    <!-- Right Column: Main Content -->
+    <div class="settings-content">
+        <div class="setting-card">
+            <div class="setting-card-header">
+                <h5>Charge Category List</h5>
+                <button class="btn btn-primary add-btn">
+                    <i class="fas fa-plus"></i> Add Charge Category
+                </button>
+            </div>
+
+            <div class="setting-card-body">
+                <!-- Table Controls -->
+                <div class="table-controls">
+                    <div class="search-section">
+                        <input type="text" class="search-input" placeholder="Search...">
+                    </div>
+                    <div class="actions-section">
+                        <div class="row-limit">
+                            <span>100</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="export-options">
+                            <i class="fas fa-copy" title="Copy"></i>
+                            <i class="fas fa-file-excel" title="Excel"></i>
+                            <i class="fas fa-file-csv" title="CSV"></i>
+                            <i class="fas fa-file-pdf" title="PDF"></i>
+                            <i class="fas fa-print" title="Print"></i>
+                            <i class="fas fa-columns" title="Column Visibility"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Responsive Table -->
+                <div class="table-responsive">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Name <i class="fas fa-caret-down"></i></th>
+                                <th>Charge Type <i class="fas fa-caret-down"></i></th>
+                                <th>Description <i class="fas fa-caret-down"></i></th>
+                                <th class="text-right">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Other Charges</td>
+                                <td>Others</td>
+                                <td>Others</td>
+                                <td class="text-right action-btns">
+                                    <i class="fas fa-pencil-alt" title="Edit"></i>
+                                    <i class="fas fa-align-justify" title="Details"></i>
+                                    <i class="fas fa-trash-alt text-danger" title="Delete"></i>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Operation Services</td>
+                                <td>Operations</td>
+                                <td>Health care operations include the administrative, financial and legal activities of a hospital, specialty practice, ancillary care provider or remote health service center.</td>
+                                <td class="text-right action-btns">
+                                    <i class="fas fa-pencil-alt" title="Edit"></i>
+                                    <i class="fas fa-align-justify" title="Details"></i>
+                                    <i class="fas fa-trash-alt text-danger" title="Delete"></i>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Fire extinguisher</td>
+                                <td>Supplier</td>
+                                <td>The size of a fire extinguisher indicates the amount of extinguishing agent it holds and is most often measured in pounds.</td>
+                                <td class="text-right action-btns">
+                                    <i class="fas fa-pencil-alt" title="Edit"></i>
+                                    <i class="fas fa-align-justify" title="Details"></i>
+                                    <i class="fas fa-trash-alt text-danger" title="Delete"></i>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Appointment Charges</td>
+                                <td>Appointment</td>
+                                <td>Define appointment fee means a non-refundable sum of money payable to body corporate practicing as a Town Planner immediately on his official engagement</td>
+                                <td class="text-right action-btns">
+                                    <i class="fas fa-pencil-alt" title="Edit"></i>
+                                    <i class="fas fa-align-justify" title="Details"></i>
+                                    <i class="fas fa-trash-alt text-danger" title="Delete"></i>
+                                </td>
+                            </tr>
+                             <tr>
+                                <td>Oxygen cylinder</td>
+                                <td>Supplier</td>
+                                <td>Best Overall - OXY5 Portable Pure Oxygen 3+1 Cans with built-in mask for Ambitious People.</td>
+                                <td class="text-right action-btns">
+                                    <i class="fas fa-pencil-alt" title="Edit"></i>
+                                    <i class="fas fa-align-justify" title="Details"></i>
+                                    <i class="fas fa-trash-alt text-danger" title="Delete"></i>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>X-ray</td>
+                                <td>Investigations</td>
+                                <td>An X-ray is a quick, painless test that produces images of the structures inside your body — particularly your bones.</td>
+                                <td class="text-right action-btns">
+                                    <i class="fas fa-pencil-alt" title="Edit"></i>
+                                    <i class="fas fa-align-justify" title="Details"></i>
+                                    <i class="fas fa-trash-alt text-danger" title="Delete"></i>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Table Footer -->
+                <div class="table-footer">
+                    <div class="records-info">
+                        Records: 1 to 22 of 22
+                    </div>
+                    <div class="pagination">
+                        <i class="fas fa-chevron-left"></i>
+                        <span class="active-page">1</span>
+                        <i class="fas fa-chevron-right"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

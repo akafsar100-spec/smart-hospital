@@ -1,0 +1,144 @@
+/* Bed Status Layout Styling */
+.settings-container {
+    display: flex;
+    gap: 20px;
+    padding: 10px 20px;
+    align-items: flex-start;
+}
+
+/* Main Content Styling */
+.settings-content {
+    flex: 1;
+    margin-top: 10px;
+}
+
+.setting-card {
+    background: #fff;
+    border: 1px solid #e7ecf1;
+    border-radius: 4px;
+}
+
+.setting-card-header {
+    padding: 15px 20px;
+    border-bottom: 1px solid #e7ecf1;
+}
+
+.setting-card-header h5 {
+    margin: 0;
+    font-size: 16px;
+    color: #333;
+    font-weight: 500;
+}
+
+.setting-card-body {
+    padding: 15px 20px;
+}
+
+/* Table Controls */
+.table-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.search-input {
+    width: 200px;
+    padding: 6px 12px;
+    border: 1px solid #dcdfe3;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+.export-options {
+    display: flex;
+    gap: 12px;
+    color: #888;
+}
+
+.export-options i {
+    cursor: pointer;
+    font-size: 14px;
+    transition: color 0.2s;
+}
+
+.export-options i:hover {
+    color: #3598dc;
+}
+
+/* Data Table */
+.table-responsive {
+    overflow-x: auto;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.data-table th {
+    text-align: left;
+    padding: 12px 15px;
+    background: #f8fbff;
+    color: #555;
+    font-weight: 500;
+    font-size: 13px;
+    border: 1px solid #f1f4f6;
+    white-space: nowrap;
+}
+
+.data-table th i {
+    font-size: 11px;
+    margin-left: 4px;
+    color: #ccc;
+}
+
+.data-table td {
+    padding: 12px 15px;
+    border: 1px solid #f1f4f6;
+    color: #555;
+    font-size: 13px;
+}
+
+
+/* Status Colors Based on Image */
+.status-allotted {
+    background-color: #fcecec !important; /* Pinkish-red */
+}
+
+.status-available {
+    background-color: #ebf9eb !important; /* Light green */
+}
+
+.status-unused {
+    background-color: #ffffff; /* White */
+}
+
+/* Footer & Pagination */
+.table-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+    color: #777;
+    font-size: 13px;
+}
+
+.pagination {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.active-page {
+    background: #f4f4f4;
+    border: 1px solid #ddd;
+    color: #555;
+    padding: 2px 8px;
+    border-radius: 3px;
+}
+
+.pagination i {
+    cursor: pointer;
+    color: #888;
+}

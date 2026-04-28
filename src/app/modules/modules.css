@@ -1,0 +1,139 @@
+.settings-container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    align-items: flex-start;
+}
+
+.settings-content {
+    flex: 1;
+}
+
+.setting-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.setting-card-header {
+    border-bottom: 1px solid #ddd;
+    background: #fff;
+}
+
+.setting-card-header h5 {
+    color: #444;
+    font-weight: 400;
+    font-size: 16px;
+    padding-left: 20px !important;
+}
+
+.module-tabs {
+    display: flex;
+}
+
+.nav-tab {
+    background: transparent;
+    border: none;
+    padding: 12px 20px;
+    font-size: 13px;
+    color: #555;
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    font-weight: 500;
+}
+
+.nav-tab:hover {
+    color: #3598dc;
+}
+
+.nav-tab.active {
+    color: #3598dc;
+    border-bottom: 2px solid #3598dc;
+}
+
+.module-table {
+    width: 100%;
+    margin-bottom: 0;
+}
+
+.module-table th {
+    border-top: none;
+    border-bottom: 1px solid #ddd !important;
+    font-weight: 600;
+    color: #333;
+    font-size: 13px;
+    padding: 12px 20px;
+}
+
+.module-table td {
+    border-top: 1px solid #eee;
+    padding: 12px 20px;
+    font-size: 13px;
+    color: #555;
+    vertical-align: middle;
+}
+
+.module-table tr:hover {
+    background-color: #f9f9f9;
+}
+
+/* Toggle Switch Styles */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 44px;
+    height: 22px;
+    margin-bottom: 0;
+    vertical-align: middle;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: .4s;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 16px;
+    width: 16px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: .4s;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.3);
+}
+
+input:checked + .slider {
+    background-color: #72c02c; /* The specific green color from the screenshot */
+}
+
+input:focus + .slider {
+    box-shadow: 0 0 1px #72c02c;
+}
+
+input:checked + .slider:before {
+    transform: translateX(22px);
+}
+
+/* Rounded sliders */
+.slider.round {
+    border-radius: 22px;
+}
+
+.slider.round:before {
+    border-radius: 50%;
+}

@@ -1,0 +1,295 @@
+<div class="settings-container">
+    <!-- Settings Sidebar -->
+   <app-settings-container></app-settings-container>
+    <!-- Main Content -->
+    <div class="settings-content">
+      <div class="setting-card">
+        <div class="setting-card-header">
+          <h5>Notification Setting</h5>
+        </div>
+        <div class="setting-card-body">
+      
+      <table class="notification-table">
+        <thead>
+          <tr>
+            <th style="width: 18%">Event</th>
+            <th style="width: 22%">Option</th>
+            <th style="width: 12%">Template Id</th>
+            <th style="width: 48%">Sample Message</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="event-name">OPD Patient Registration</td>
+            <td>
+              <div class="checkbox-group">
+                <div class="checkbox-item">
+                  <input type="checkbox" id="opd-reg-email" checked>
+                  <label for="opd-reg-email">Email</label>
+                </div>
+                <div class="checkbox-item">
+                  <input type="checkbox" id="opd-reg-sms">
+                  <label for="opd-reg-sms">SMS</label>
+                </div>
+                <div class="checkbox-item">
+                  <input type="checkbox" id="opd-reg-mobile">
+                  <label for="opd-reg-mobile">Mobile App</label>
+                </div>
+              </div>
+            </td>
+            <td class="template-id"></td>
+            <td>
+              <div class="sample-message">
+                Dear patient_name your OPD Registration at Smart Hospital is successful on date appointment_date with Patient Id patient_id and OPD No opdno
+              </div>
+              <button class="edit-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
+                </svg>
+              </button>
+            </td>
+          </tr>
+
+          <tr>
+            <td class="event-name">IPD Patient Registration</td>
+            <td>
+              <div class="checkbox-group">
+                <div class="checkbox-item">
+                  <input type="checkbox" id="ipd-reg-email" checked>
+                  <label for="ipd-reg-email">Email</label>
+                </div>
+                <div class="checkbox-item">
+                  <input type="checkbox" id="ipd-reg-sms">
+                  <label for="ipd-reg-sms">SMS</label>
+                </div>
+                <div class="checkbox-item">
+                  <input type="checkbox" id="ipd-reg-mobile" checked>
+                  <label for="ipd-reg-mobile">Mobile App</label>
+                </div>
+              </div>
+            </td>
+            <td class="template-id"></td>
+            <td>
+              <div class="sample-message">
+                Dear patient_name your IPD Registration at Smart Hospital is successful with Patient Id patient_id and IPD No ipd_no
+              </div>
+              <button class="edit-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
+                </svg>
+              </button>
+            </td>
+          </tr>
+
+          <tr>
+            <td class="event-name">IPD Patient Discharge</td>
+            <td>
+              <div class="checkbox-group">
+                <div class="checkbox-item">
+                  <input type="checkbox" id="ipd-dis-email" checked>
+                  <label for="ipd-dis-email">Email</label>
+                </div>
+                <div class="checkbox-item">
+                  <input type="checkbox" id="ipd-dis-sms">
+                  <label for="ipd-dis-sms">SMS</label>
+                </div>
+                <div class="checkbox-item">
+                  <input type="checkbox" id="ipd-dis-mobile" checked>
+                  <label for="ipd-dis-mobile">Mobile App</label>
+                </div>
+              </div>
+            </td>
+            <td class="template-id"></td>
+            <td>
+              <div class="sample-message">
+                IPD Patient patient_name is now discharged from Smart Hospital Total bill amount is currency_symbol total_amount Total paid amount is currency_symbol paid_amount Total balance bill amount is currency_symbol balance_amount
+              </div>
+              <button class="edit-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
+                </svg>
+              </button>
+            </td>
+          </tr>
+
+          <tr>
+            <td class="event-name">Login Credential</td>
+            <td>
+              <div class="checkbox-group">
+                <div class="checkbox-item">
+                  <input type="checkbox" id="login-email" checked>
+                  <label for="login-email">Email</label>
+                </div>
+                <div class="checkbox-item">
+                  <input type="checkbox" id="login-sms">
+                  <label for="login-sms">SMS</label>
+                </div>
+              </div>
+            </td>
+            <td class="template-id"></td>
+            <td>
+              <div class="sample-message">
+                Hello display_name your Smart Hospital login details are Url: url Username: username Password: password
+              </div>
+              <button class="edit-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
+                </svg>
+              </button>
+            </td>
+          </tr>
+
+          <tr>
+            <td class="event-name">Appointment Approved</td>
+            <td>
+              <div class="checkbox-group">
+                <div class="checkbox-item">
+                  <input type="checkbox" id="appt-email" checked>
+                  <label for="appt-email">Email</label>
+                </div>
+                <div class="checkbox-item">
+                  <input type="checkbox" id="appt-sms">
+                  <label for="appt-sms">SMS</label>
+                </div>
+                <div class="checkbox-item">
+                  <input type="checkbox" id="appt-mobile">
+                  <label for="appt-mobile">Mobile App</label>
+                </div>
+              </div>
+            </td>
+            <td class="template-id"></td>
+            <td>
+              <div class="sample-message">
+                Dear atient_name  your appointment with staff_name staff_surname is confirmed on date with appointment no: appointment_no
+              </div>
+              <button class="edit-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
+                </svg>
+              </button>
+            </td>
+          </tr>
+
+          <tr>
+            <td class="event-name">Live Meeting</td>
+            <td>
+              <div class="checkbox-group">
+                <div class="checkbox-item">
+                  <input type="checkbox" id="meeting-email" checked>
+                  <label for="meeting-email">Email</label>
+                </div>
+                <div class="checkbox-item">
+                  <input type="checkbox" id="meeting-sms">
+                  <label for="meeting-sms">SMS</label>
+                </div>
+              </div>
+            </td>
+            <td class="template-id"></td>
+            <td>
+              <div class="sample-message">
+                Dear staff, your live meeting title has been scheduled on date for the duration of duration minute.
+              </div>
+              <button class="edit-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
+                </svg>
+              </button>
+            </td>
+          </tr>
+
+          <tr>
+            <td class="event-name">Live Consult</td>
+            <td>
+              <div class="checkbox-group">
+                <div class="checkbox-item">
+                  <input type="checkbox" id="consult-email" checked>
+                  <label for="consult-email">Email</label>
+                </div>
+                <div class="checkbox-item">
+                  <input type="checkbox" id="consult-sms">
+                  <label for="consult-sms">SMS</label>
+                </div>
+                <div class="checkbox-item">
+                  <input type="checkbox" id="consult-mobile">
+                  <label for="consult-mobile">Mobile App</label>
+                </div>
+              </div>
+            </td>
+            <td class="template-id"></td>
+            <td>
+              <div class="sample-message">
+                Dear patient, your live consultation title has been scheduled on date for the duration of duration minute.
+              </div>
+              <button class="edit-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
+                </svg>
+              </button>
+            </td>
+          </tr>
+
+          <tr>
+            <td class="event-name">OPD Patient Discharged</td>
+            <td>
+              <div class="checkbox-group">
+                <div class="checkbox-item">
+                  <input type="checkbox" id="opd-dis-email" checked>
+                  <label for="opd-dis-email">Email</label>
+                </div>
+                <div class="checkbox-item">
+                  <input type="checkbox" id="opd-dis-sms">
+                  <label for="opd-dis-sms">SMS</label>
+                </div>
+                <div class="checkbox-item">
+                  <input type="checkbox" id="opd-dis-mobile" checked>
+                  <label for="opd-dis-mobile">Mobile App</label>
+                </div>
+              </div>
+            </td>
+            <td class="template-id"></td>
+            <td>
+              <div class="sample-message">
+                OPD No opd_no patient_name is now discharged from Smart Hospital. Total bill amount was currency_symbol total_amount Total paid amount was currency_symbol paid_amount Total balance amount is currency_symbol balance_amount
+              </div>
+              <button class="edit-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
+                </svg>
+              </button>
+            </td>
+          </tr>
+
+          <tr>
+            <td class="event-name">Forgot Password</td>
+            <td>
+              <div class="checkbox-group">
+                <div class="checkbox-item">
+                  <input type="checkbox" id="forgot-email" checked>
+                  <label for="forgot-email">Email</label>
+                </div>
+              </div>
+            </td>
+            <td class="template-id"></td>
+            <td>
+              <div class="sample-message">
+                Dear display_name, recently a request was submitted to reset password for your account with email: email. If you didn't make the request, just ignore this email, otherwise you can reset your password using this link <a href="#">click here to reset your password</a>, if you're having trouble clicking the password reset link, copy and paste below URL into your web browser. resetpasslink<br><br>
+                Regards,<br>
+                Smart Hospital
+              </div>
+              <button class="edit-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
+                </svg>
+              </button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="form-group text-right">
+        <button class="btn btn-primary btn-save">Save</button>
+      </div>
+      </div>
+      </div>
+    </div>
+  </div>

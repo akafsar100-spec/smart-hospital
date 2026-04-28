@@ -1,0 +1,315 @@
+/* Bed Type Layout Styling */
+.settings-container {
+    display: flex;
+    gap: 20px;
+    padding: 10px 20px;
+    align-items: flex-start;
+}
+
+/* Main Content Styling */
+.settings-content {
+    flex: 1;
+    margin-top: 10px;
+}
+
+.setting-card {
+    background: #fff;
+    border: 1px solid #e7ecf1;
+    border-radius: 4px;
+}
+
+.setting-card-header {
+    padding: 15px 20px;
+    border-bottom: 1px solid #e7ecf1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.setting-card-header h5 {
+    margin: 0;
+    font-size: 16px;
+    color: #333;
+    font-weight: 500;
+}
+
+.setting-card-body {
+    padding: 15px 20px;
+}
+
+/* Button Styling */
+.btn {
+    padding: 6px 12px;
+    border-radius: 3px;
+    font-size: 13px;
+    font-weight: 400;
+    cursor: pointer;
+    border: 1px solid transparent;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    transition: all 0.2s ease;
+}
+
+.btn-primary.add-btn {
+    background: #3598dc;
+    border-color: #3598dc;
+    color: #fff;
+}
+
+.btn-primary.add-btn:hover {
+    background: #2a80b9;
+}
+
+/* Table Controls */
+.table-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.search-input {
+    width: 200px;
+    padding: 6px 12px;
+    border: 1px solid #dcdfe3;
+    border-radius: 4px;
+    font-size: 13px;
+    /* Add bottom border like search bar in UI */
+    border-bottom: 2px solid #ddd;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-radius: 0;
+}
+.search-input:focus {
+    outline: none;
+    border-bottom-color: #3598dc;
+}
+
+.export-options {
+    display: flex;
+    gap: 12px;
+    color: #888;
+}
+
+.export-options i {
+    cursor: pointer;
+    font-size: 14px;
+    transition: color 0.2s;
+}
+
+.export-options i:hover {
+    color: #3598dc;
+}
+
+/* Data Table */
+.table-responsive {
+    overflow-x: auto;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.data-table th {
+    text-align: left;
+    padding: 12px 15px;
+    background: #ffffff;
+    color: #333;
+    font-weight: 600;
+    font-size: 13px;
+    border-bottom: 1px solid #ddd;
+    white-space: nowrap;
+}
+
+.data-table th i {
+    font-size: 11px;
+    margin-left: 4px;
+    color: #ccc;
+}
+
+.data-table td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #f9f9f9;
+    color: #555;
+    font-size: 13px;
+    vertical-align: middle;
+}
+
+.text-primary {
+    color: #3598dc !important;
+}
+
+.text-right {
+    text-align: right;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+}
+
+.actions i {
+    cursor: pointer;
+    font-size: 14px;
+    color: #888;
+}
+
+.actions i:hover {
+    color: #3598dc;
+}
+
+/* Footer & Pagination */
+.table-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+    color: #777;
+    font-size: 13px;
+}
+
+.pagination {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.active-page {
+    background: #f4f4f4;
+    border: 1px solid #ddd;
+    color: #555;
+    padding: 2px 8px;
+    border-radius: 3px;
+}
+
+.pagination i {
+    cursor: pointer;
+    color: #888;
+}
+
+/* Modal Styling */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 10vh;
+    z-index: 1000;
+}
+
+.modal-content {
+    background: #fff;
+    width: 100%;
+    max-width: 500px;
+    border-radius: 4px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.modal-header {
+    background: #1ea6ff;
+    color: #fff;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.modal-header h4 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.close-btn {
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 24px;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0;
+}
+
+.modal-body {
+    padding: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 13px;
+    color: #333;
+}
+
+.text-danger {
+    color: #dc3545;
+}
+
+.form-control {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 13px;
+    outline: none;
+}
+
+.form-control:focus {
+    border-color: #1ea6ff;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.checkbox-group input[type="checkbox"] {
+    margin: 0;
+}
+
+.checkbox-group label {
+    margin: 0;
+    font-size: 13px;
+    color: #333;
+}
+
+.modal-footer {
+    padding: 15px 20px;
+    border-top: 1px solid #eee;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.btn-save {
+    background: #1ea6ff;
+    color: #fff;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 3px;
+    font-size: 13px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.btn-save:hover {
+    background: #158cde;
+}
+
